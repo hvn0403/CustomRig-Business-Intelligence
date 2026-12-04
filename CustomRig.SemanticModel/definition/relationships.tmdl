@@ -1,0 +1,23 @@
+relationship b4dc417d-f39d-4024-8ee6-6360a3be9a5d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: orders.order_date
+	toColumn: LocalDateTable_ff0cf1b1-3993-4b2e-bd93-e21f412b6479.Date
+
+relationship f8d17833-b2c1-4129-96da-60174ee73a70
+	joinOnDateBehavior: datePartOnly
+	fromColumn: orders.completion_date
+	toColumn: LocalDateTable_56f9ab7d-4e59-4b83-b6b5-d8f281d786b2.Date
+
+relationship 05fcc4f1-b9ea-4346-b838-a015c7380e04
+	joinOnDateBehavior: datePartOnly
+	fromColumn: inventory_movements.movement_date
+	toColumn: LocalDateTable_5d40d661-33b8-4d1f-a9ff-9383c28c4fd0.Date
+
+relationship AutoDetected_af1e59ee-76f6-421c-bff7-1452a83a0731
+	fromColumn: components.order_id
+	toColumn: orders.order_id
+
+relationship AutoDetected_72527683-9a78-4220-bba7-e92627d4a14a
+	fromColumn: inventory_movements.component_id
+	toColumn: components.component_id
+

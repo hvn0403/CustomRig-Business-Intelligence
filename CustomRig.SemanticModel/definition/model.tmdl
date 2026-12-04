@@ -1,0 +1,31 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["orders","inventory_movements","components"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table orders
+ref table DateTableTemplate_c992d121-fb50-4035-897d-4806bc5972bc
+ref table LocalDateTable_ff0cf1b1-3993-4b2e-bd93-e21f412b6479
+ref table LocalDateTable_56f9ab7d-4e59-4b83-b6b5-d8f281d786b2
+ref table inventory_movements
+ref table LocalDateTable_5d40d661-33b8-4d1f-a9ff-9383c28c4fd0
+ref table components
+
+ref table 'Scenario Price'
+ref table 'Scenario Cost'
+ref table 'Scenario Volume'
+ref table 'Scenario Reuse'
+ref table 'Scenario Savings'
+
+ref cultureInfo en-US
+

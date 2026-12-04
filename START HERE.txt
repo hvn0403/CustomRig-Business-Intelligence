@@ -1,0 +1,1 @@
+Extract the entire ZIP to a new folder. Open CustomRig.pbip in Power BI Desktop. See README.md and documentation/Scenario_Analysis.md. Do not separate the Report and SemanticModel folders. All data is synthetic.

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CustomRig"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "019e0689-d37d-4c7e-9084-031f3546f236"
+  }
+}

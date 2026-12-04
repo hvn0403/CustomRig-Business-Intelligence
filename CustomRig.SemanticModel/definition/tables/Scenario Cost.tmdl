@@ -1,0 +1,18 @@
+table 'Scenario Cost'
+	lineageTag: c76a71b7-9fec-4b2b-8e39-44bb8dcc968f
+
+	column 'Cost before reuse'
+		dataType: int64
+		formatString: $#,0
+		lineageTag: 24bd9679-22d6-4ab9-b490-99921755c31c
+		summarizeBy: none
+		sourceColumn: Cost before reuse
+
+	partition 'Scenario Cost' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromColumns({{300, 325, 350, 375, 400, 425, 450, 475, 500, 525, 550, 575, 600, 625, 650, 675, 700, 725, 750, 775, 800, 825, 850, 875, 900, 925, 950, 975, 1000, 1025, 1050, 1075, 1100, 1125, 1150, 1175, 1200, 1225, 1250, 1275, 1300, 1325, 1350, 1375, 1400, 1425, 1450, 1475, 1500}}, {"Cost before reuse"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Cost before reuse", Int64.Type}})
+				in
+				    Typed

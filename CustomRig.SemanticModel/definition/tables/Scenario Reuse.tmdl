@@ -1,0 +1,18 @@
+table 'Scenario Reuse'
+	lineageTag: 16633c68-f033-49d2-902e-9becc0a8b0ce
+
+	column 'Build reuse percent'
+		dataType: int64
+		formatString: 0
+		lineageTag: 493a0a93-d778-4bfe-8d1a-6d776a1e876c
+		summarizeBy: none
+		sourceColumn: Build reuse percent
+
+	partition 'Scenario Reuse' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromColumns({{0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100}}, {"Build reuse percent"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Build reuse percent", Int64.Type}})
+				in
+				    Typed

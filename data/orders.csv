@@ -1,0 +1,190 @@
+order_id,customer_id,order_date,completion_date,category,revenue,direct_cost,fulfillment_days,channel,uses_recovered
+1,78,2020-05-24,2020-05-30,Custom desktop PCs,765,592.5,6,Facebook Marketplace,0
+2,94,2020-05-27,2020-05-28,Hardware upgrades,236,106.66,1,Word of mouth,0
+3,119,2020-06-05,2020-06-10,Gaming PCs,964,598.8,5,Facebook Marketplace,1
+4,38,2020-06-25,2020-07-02,Gaming PCs,929,744.49,7,Friends and family,1
+5,114,2020-07-11,2020-07-18,Gaming PCs,1151,770.97,7,Friends and family,0
+6,25,2020-07-31,2020-08-07,Gaming PCs,847,628.6,7,Word of mouth,0
+7,85,2020-08-16,2020-08-17,Computer repairs,149,141.39,1,Facebook Marketplace,0
+8,11,2020-08-17,2020-08-20,Hardware upgrades,328,176.78,3,Friends and family,0
+9,49,2020-09-29,2020-09-30,Hardware upgrades,172,113.09,1,Facebook Marketplace,0
+10,107,2020-10-02,2020-10-09,Gaming PCs,1108,726.34,7,Facebook Marketplace,0
+11,46,2020-10-31,2020-11-06,Gaming PCs,951,658.51,6,Facebook Marketplace,1
+12,90,2020-11-06,2020-11-09,Computer repairs,83,57.39,3,Other online marketplaces,0
+13,78,2020-11-06,2020-11-07,Computer repairs,166,111.33,1,Word of mouth,0
+14,94,2020-11-11,2020-11-16,Hardware upgrades,151,58.65,5,Facebook Marketplace,0
+15,26,2021-01-06,2021-01-13,Gaming PCs,1133,498.48,7,Facebook Marketplace,0
+16,70,2021-01-25,2021-01-27,Computer repairs,91,116.78,2,Other online marketplaces,0
+17,118,2021-01-29,2021-02-05,Gaming PCs,1243,653.72,7,Facebook Marketplace,1
+18,63,2021-02-27,2021-03-02,Hardware upgrades,237,169.34,3,Facebook Marketplace,0
+19,113,2021-03-12,2021-03-18,Custom desktop PCs,862,738.61,6,Other online marketplaces,1
+20,31,2021-04-02,2021-04-05,Hardware upgrades,345,205.14,3,Facebook Marketplace,0
+21,11,2021-04-19,2021-04-26,Custom desktop PCs,783,571.96,7,Facebook Marketplace,0
+22,105,2021-05-07,2021-05-13,Gaming PCs,921,641.58,6,Facebook Marketplace,0
+23,99,2021-05-15,2021-05-20,Computer repairs,148,122.14,5,Facebook Marketplace,0
+24,61,2021-05-15,2021-05-22,Gaming PCs,1219,829.48,7,Other online marketplaces,1
+25,34,2021-05-17,2021-05-19,Hardware upgrades,342,226.19,2,Word of mouth,0
+26,55,2021-06-11,2021-06-18,Gaming PCs,866,629.41,7,Other online marketplaces,1
+27,97,2021-06-11,2021-06-16,Hardware upgrades,295,204.46,5,Word of mouth,0
+28,92,2021-07-15,2021-07-17,Computer repairs,129,240.36,2,Facebook Marketplace,0
+29,84,2021-07-22,2021-07-29,Gaming PCs,1105,706.89,7,Facebook Marketplace,1
+30,58,2021-08-05,2021-08-12,Gaming PCs,1198,733.2,7,Facebook Marketplace,0
+31,9,2021-08-21,2021-08-26,Gaming PCs,930,693.64,5,Facebook Marketplace,1
+32,71,2021-08-23,2021-08-28,Hardware upgrades,314,62.43,5,Facebook Marketplace,0
+33,1,2021-09-17,2021-09-22,Gaming PCs,194,223.68,5,Facebook Marketplace,0
+34,30,2021-09-28,2021-09-29,Computer repairs,139,95.35,1,Facebook Marketplace,0
+35,111,2021-10-26,2021-10-27,Computer repairs,134,108.33,1,Facebook Marketplace,0
+36,31,2021-11-17,2021-11-22,Computer repairs,93,60.45,5,Facebook Marketplace,0
+37,28,2021-11-18,2021-11-22,Hardware upgrades,189,150.1,4,Word of mouth,0
+38,120,2021-11-24,2021-12-01,Custom desktop PCs,888,677.54,7,Friends and family,1
+39,61,2021-12-16,2021-12-21,Computer repairs,94,58.43,5,Facebook Marketplace,0
+40,104,2021-12-17,2021-12-21,Computer repairs,108,60.98,4,Facebook Marketplace,0
+41,87,2022-01-26,2022-01-27,Computer repairs,87,113.04,1,Friends and family,0
+42,16,2022-01-30,2022-02-05,Gaming PCs,961,617.21,6,Other online marketplaces,1
+43,32,2022-01-31,2022-02-07,Gaming PCs,1055,620.64,7,Word of mouth,1
+44,80,2022-02-01,2022-02-02,Computer repairs,149,119.71,1,Facebook Marketplace,0
+45,75,2022-02-11,2022-02-18,Gaming PCs,1110,763.72,7,Word of mouth,0
+46,120,2022-02-17,2022-02-20,Hardware upgrades,398,234.22,3,Facebook Marketplace,0
+47,31,2022-02-20,2022-02-23,Computer repairs,162,117.04,3,Facebook Marketplace,0
+48,86,2022-03-21,2022-03-23,Computer repairs,142,83.64,2,Word of mouth,0
+49,41,2022-05-02,2022-05-06,Hardware upgrades,367,295.87,4,Other online marketplaces,0
+50,2,2022-05-08,2022-05-09,Hardware upgrades,177,83.64,1,Word of mouth,0
+51,13,2022-05-23,2022-05-30,Gaming PCs,943,720.01,7,Facebook Marketplace,1
+52,65,2022-05-27,2022-06-01,Gaming PCs,1082,770.57,5,Facebook Marketplace,0
+53,113,2022-06-23,2022-06-29,Gaming PCs,1222,782.29,6,Facebook Marketplace,0
+54,48,2022-07-19,2022-07-24,Gaming PCs,851,737.27,5,Facebook Marketplace,1
+55,107,2022-08-09,2022-08-15,Gaming PCs,1187,888.51,6,Word of mouth,0
+56,79,2022-08-15,2022-08-21,Custom desktop PCs,788,624.06,6,Other online marketplaces,0
+57,68,2022-08-18,2022-08-25,Gaming PCs,1124,760.89,7,Facebook Marketplace,0
+58,39,2022-08-28,2022-09-04,Custom desktop PCs,960,729.28,7,Other online marketplaces,0
+59,113,2022-09-04,2022-09-09,Gaming PCs,1098,737.8,5,Facebook Marketplace,1
+60,114,2022-09-29,2022-09-30,Computer repairs,144,68.44,1,Facebook Marketplace,0
+61,20,2022-10-04,2022-10-11,Gaming PCs,1183,782.73,7,Facebook Marketplace,0
+62,27,2022-10-09,2022-10-14,Hardware upgrades,369,205.93,5,Word of mouth,0
+63,88,2022-10-12,2022-10-17,Custom desktop PCs,1124,748.04,5,Word of mouth,1
+64,65,2022-11-01,2022-11-04,Hardware upgrades,154,139.54,3,Word of mouth,0
+65,12,2022-12-11,2022-12-12,Hardware upgrades,163,98.4,1,Word of mouth,0
+66,78,2023-01-02,2023-01-07,Hardware upgrades,161,129.14,5,Word of mouth,0
+67,57,2023-01-19,2023-01-23,Hardware upgrades,289,207.8,4,Facebook Marketplace,0
+68,66,2023-01-22,2023-01-27,Gaming PCs,915,627.05,5,Word of mouth,0
+69,22,2023-02-05,2023-02-12,Gaming PCs,1070,744.65,7,Word of mouth,0
+70,66,2023-02-25,2023-03-03,Gaming PCs,1209,832.61,6,Word of mouth,1
+71,43,2023-03-01,2023-03-06,Computer repairs,145,96.47,5,Facebook Marketplace,0
+72,87,2023-03-05,2023-03-07,Computer repairs,164,76.33,2,Facebook Marketplace,0
+73,19,2023-03-25,2023-03-27,Computer repairs,110,271.38,2,Facebook Marketplace,0
+74,61,2023-04-01,2023-04-03,Hardware upgrades,357,246.23,2,Word of mouth,0
+75,59,2023-04-02,2023-04-03,Hardware upgrades,156,114.11,1,Facebook Marketplace,0
+76,74,2023-04-08,2023-04-15,Custom desktop PCs,1045,747.24,7,Facebook Marketplace,1
+77,50,2023-04-25,2023-05-02,Gaming PCs,966,708.01,7,Word of mouth,1
+78,19,2023-05-08,2023-05-10,Hardware upgrades,371,239.06,2,Word of mouth,0
+79,115,2023-05-14,2023-05-15,Hardware upgrades,179,171.14,1,Friends and family,0
+80,100,2023-05-23,2023-05-28,Gaming PCs,885,577.75,5,Facebook Marketplace,1
+81,103,2023-06-05,2023-06-07,Computer repairs,112,66.84,2,Other online marketplaces,0
+82,60,2023-06-17,2023-06-24,Gaming PCs,1059,624.05,7,Facebook Marketplace,1
+83,118,2023-06-19,2023-06-21,Computer repairs,148,130.06,2,Friends and family,0
+84,18,2023-06-19,2023-06-23,Hardware upgrades,385,157.95,4,Friends and family,0
+85,68,2023-06-26,2023-07-03,Gaming PCs,1072,712.68,7,Other online marketplaces,1
+86,41,2023-06-29,2023-07-06,Gaming PCs,1085,690.84,7,Other online marketplaces,0
+87,79,2023-07-03,2023-07-09,Gaming PCs,870,633.51,6,Friends and family,1
+88,55,2023-07-24,2023-07-31,Gaming PCs,948,677.02,7,Friends and family,1
+89,58,2023-07-30,2023-08-04,Computer repairs,122,96.99,5,Friends and family,0
+90,58,2023-08-12,2023-08-16,Computer repairs,120,91.74,4,Facebook Marketplace,0
+91,108,2023-08-12,2023-08-17,Gaming PCs,1212,729.08,5,Word of mouth,1
+92,63,2023-08-15,2023-08-20,Hardware upgrades,191,127.79,5,Word of mouth,0
+93,57,2023-08-29,2023-09-04,Custom desktop PCs,769,483.99,6,Facebook Marketplace,1
+94,31,2023-09-17,2023-09-20,Computer repairs,118,91.46,3,Facebook Marketplace,0
+95,115,2023-10-10,2023-10-13,Hardware upgrades,299,246.07,3,Word of mouth,0
+96,20,2023-10-15,2023-10-17,Computer repairs,134,89.81,2,Facebook Marketplace,0
+97,91,2023-11-14,2023-11-16,Hardware upgrades,254,97.52,2,Facebook Marketplace,0
+98,53,2023-11-23,2023-11-29,Gaming PCs,916,681.37,6,Facebook Marketplace,1
+99,54,2023-12-08,2023-12-14,Gaming PCs,977,748.41,6,Facebook Marketplace,1
+100,50,2023-12-10,2023-12-14,Computer repairs,174,62.38,4,Other online marketplaces,0
+101,90,2023-12-18,2023-12-25,Gaming PCs,1125,778.16,7,Facebook Marketplace,1
+102,49,2023-12-20,2023-12-27,Gaming PCs,888,744.61,7,Word of mouth,1
+103,73,2024-01-14,2024-01-18,Hardware upgrades,286,209.0,4,Word of mouth,0
+104,44,2024-01-22,2024-01-26,Hardware upgrades,294,176.46,4,Facebook Marketplace,0
+105,24,2024-01-27,2024-02-02,Gaming PCs,1126,756.07,6,Word of mouth,1
+106,103,2024-02-08,2024-02-11,Hardware upgrades,200,133.64,3,Facebook Marketplace,0
+107,113,2024-02-14,2024-02-20,Gaming PCs,975,649.51,6,Word of mouth,1
+108,72,2024-02-28,2024-03-05,Gaming PCs,1160,799.68,6,Facebook Marketplace,0
+109,11,2024-03-02,2024-03-04,Hardware upgrades,303,76.4,2,Facebook Marketplace,0
+110,63,2024-03-06,2024-03-10,Hardware upgrades,385,288.26,4,Word of mouth,0
+111,89,2024-03-19,2024-03-21,Hardware upgrades,267,201.69,2,Word of mouth,0
+112,58,2024-03-25,2024-03-29,Computer repairs,131,99.03,4,Friends and family,0
+113,38,2024-04-03,2024-04-08,Custom desktop PCs,986,744.31,5,Facebook Marketplace,1
+114,40,2024-04-21,2024-04-23,Computer repairs,152,93.52,2,Word of mouth,0
+115,61,2024-04-22,2024-04-25,Hardware upgrades,379,265.16,3,Word of mouth,0
+116,55,2024-04-24,2024-04-27,Hardware upgrades,239,195.73,3,Other online marketplaces,0
+117,43,2024-05-04,2024-05-09,Computer repairs,160,113.43,5,Facebook Marketplace,0
+118,35,2024-05-04,2024-05-10,Gaming PCs,568,491.48,6,Facebook Marketplace,1
+119,16,2024-05-06,2024-05-11,Gaming PCs,865,477.38,5,Word of mouth,0
+120,16,2024-05-22,2024-05-25,Hardware upgrades,247,143.87,3,Word of mouth,0
+121,24,2024-06-08,2024-06-15,Gaming PCs,863,677.72,7,Facebook Marketplace,1
+122,36,2024-06-08,2024-06-12,Hardware upgrades,191,225.09,4,Word of mouth,0
+123,77,2024-06-16,2024-06-23,Gaming PCs,1044,837.21,7,Facebook Marketplace,1
+124,107,2024-06-21,2024-06-26,Custom desktop PCs,949,760.13,5,Facebook Marketplace,1
+125,47,2024-06-21,2024-06-26,Gaming PCs,1017,727.94,5,Facebook Marketplace,1
+126,91,2024-07-07,2024-07-12,Custom desktop PCs,881,672.76,5,Word of mouth,1
+127,6,2024-07-18,2024-07-21,Hardware upgrades,226,173.52,3,Other online marketplaces,0
+128,38,2024-07-22,2024-07-27,Computer repairs,128,78.53,5,Word of mouth,0
+129,82,2024-08-02,2024-08-04,Hardware upgrades,394,117.34,2,Friends and family,0
+130,14,2024-08-03,2024-08-07,Hardware upgrades,362,247.97,4,Friends and family,0
+131,37,2024-08-11,2024-08-18,Custom desktop PCs,889,530.74,7,Word of mouth,1
+132,44,2024-08-28,2024-09-03,Gaming PCs,891,624.23,6,Facebook Marketplace,0
+133,33,2024-08-30,2024-09-04,Gaming PCs,914,613.43,5,Other online marketplaces,1
+134,15,2024-09-04,2024-09-08,Hardware upgrades,287,168.16,4,Friends and family,0
+135,63,2024-09-07,2024-09-13,Gaming PCs,1065,785.98,6,Facebook Marketplace,1
+136,88,2024-09-24,2024-10-01,Custom desktop PCs,1125,711.99,7,Facebook Marketplace,0
+137,104,2024-10-06,2024-10-08,Computer repairs,174,142.61,2,Word of mouth,0
+138,11,2024-10-15,2024-10-18,Hardware upgrades,301,230.68,3,Other online marketplaces,0
+139,72,2024-10-30,2024-11-04,Custom desktop PCs,1124,821.25,5,Friends and family,0
+140,77,2024-11-11,2024-11-16,Hardware upgrades,219,71.29,5,Friends and family,0
+141,100,2024-11-14,2024-11-19,Gaming PCs,860,682.55,5,Word of mouth,0
+142,117,2024-11-21,2024-11-27,Gaming PCs,1035,737.53,6,Facebook Marketplace,1
+143,55,2024-11-25,2024-11-30,Computer repairs,90,62.88,5,Facebook Marketplace,0
+144,8,2024-11-29,2024-12-04,Computer repairs,179,106.75,5,Word of mouth,0
+145,13,2024-12-04,2024-12-11,Gaming PCs,1069,770.98,7,Other online marketplaces,1
+146,59,2025-01-17,2025-01-18,Computer repairs,117,102.27,1,Facebook Marketplace,0
+147,42,2025-01-21,2025-01-24,Hardware upgrades,297,222.99,3,Facebook Marketplace,0
+148,111,2025-02-06,2025-02-10,Computer repairs,138,123.22,4,Word of mouth,0
+149,85,2025-02-16,2025-02-17,Computer repairs,142,94.08,1,Friends and family,0
+150,53,2025-03-14,2025-03-20,Gaming PCs,986,665.58,6,Facebook Marketplace,1
+151,47,2025-03-22,2025-03-29,Gaming PCs,888,649.48,7,Word of mouth,1
+152,81,2025-03-24,2025-03-30,Gaming PCs,903,656.45,6,Facebook Marketplace,0
+153,27,2025-05-03,2025-05-04,Computer repairs,100,110.33,1,Facebook Marketplace,0
+154,119,2025-05-09,2025-05-11,Computer repairs,157,127.89,2,Facebook Marketplace,0
+155,63,2025-05-16,2025-05-23,Gaming PCs,958,640.78,7,Facebook Marketplace,0
+156,78,2025-05-20,2025-05-27,Gaming PCs,1056,650.93,7,Friends and family,0
+157,21,2025-05-25,2025-06-01,Gaming PCs,1211,777.18,7,Facebook Marketplace,1
+158,71,2025-05-28,2025-05-29,Computer repairs,152,101.04,1,Facebook Marketplace,0
+159,108,2025-06-07,2025-06-12,Gaming PCs,934,700.43,5,Other online marketplaces,1
+160,16,2025-06-20,2025-06-26,Custom desktop PCs,959,732.9,6,Word of mouth,0
+161,64,2025-08-06,2025-08-08,Computer repairs,105,83.7,2,Other online marketplaces,0
+162,66,2025-08-10,2025-08-16,Gaming PCs,870,681.07,6,Word of mouth,1
+163,107,2025-08-12,2025-08-18,Gaming PCs,1149,887.04,6,Word of mouth,0
+164,32,2025-08-13,2025-08-17,Computer repairs,143,314.48,4,Word of mouth,0
+165,50,2025-08-29,2025-08-31,Hardware upgrades,194,120.91,2,Facebook Marketplace,0
+166,66,2025-09-11,2025-09-18,Gaming PCs,1205,760.27,7,Word of mouth,0
+167,111,2025-10-09,2025-10-14,Gaming PCs,580,444.18,5,Facebook Marketplace,1
+168,44,2025-10-28,2025-11-01,Hardware upgrades,297,196.66,4,Other online marketplaces,0
+169,35,2025-11-17,2025-11-22,Computer repairs,113,252.26,5,Friends and family,0
+170,93,2025-11-28,2025-12-04,Gaming PCs,965,462.55,6,Facebook Marketplace,1
+171,75,2025-12-11,2025-12-16,Hardware upgrades,345,196.26,5,Other online marketplaces,0
+172,111,2025-12-12,2025-12-18,Gaming PCs,967,636.91,6,Facebook Marketplace,1
+173,62,2025-12-19,2025-12-26,Custom desktop PCs,989,662.89,7,Facebook Marketplace,1
+174,98,2025-12-19,2025-12-26,Gaming PCs,1080,828.35,7,Word of mouth,0
+175,112,2026-01-08,2026-01-14,Gaming PCs,1083,816.6,6,Word of mouth,1
+176,9,2026-03-06,2026-03-13,Custom desktop PCs,768,669.95,7,Facebook Marketplace,0
+177,30,2026-03-19,2026-03-22,Hardware upgrades,352,243.44,3,Word of mouth,0
+178,13,2026-03-21,2026-03-25,Computer repairs,132,243.44,4,Friends and family,0
+179,112,2026-04-07,2026-04-14,Custom desktop PCs,914,607.32,7,Facebook Marketplace,0
+180,89,2026-05-16,2026-05-21,Gaming PCs,1250,711.26,5,Facebook Marketplace,0
+181,6,2026-06-19,2026-06-20,Computer repairs,155,138.86,1,Facebook Marketplace,0
+182,38,2026-07-17,2026-07-18,Computer repairs,128,87.39,1,Facebook Marketplace,0
+183,19,2026-07-23,2026-07-29,Gaming PCs,1204,839.75,6,Facebook Marketplace,1
+184,73,2026-07-30,2026-08-05,Custom desktop PCs,1147,853.22,6,Word of mouth,0
+185,22,2026-08-14,2026-08-16,Hardware upgrades,373,218.13,2,Facebook Marketplace,0
+186,112,2026-08-31,2026-09-07,Gaming PCs,1231,963.07,7,Facebook Marketplace,0
+187,64,2026-10-01,2026-10-03,Computer repairs,122,81.45,2,Other online marketplaces,0
+188,30,2026-10-20,2026-10-22,Hardware upgrades,211,164.49,2,Word of mouth,0
+189,59,2026-11-17,2026-11-23,Custom desktop PCs,930,726.52,6,Facebook Marketplace,1

@@ -1,0 +1,18 @@
+table 'Scenario Savings'
+	lineageTag: 1b3f52dd-7f06-4a5d-9001-f0cd2ff3fbb9
+
+	column 'Savings per reused build'
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: afc4b2e7-6728-4895-9504-bfcec43396eb
+		summarizeBy: none
+		sourceColumn: Savings per reused build
+
+	partition 'Scenario Savings' = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromColumns({{0, 5, 10, 15, 20, 25, 30, 35, 35.56, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 150}}, {"Savings per reused build"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Savings per reused build", type number}})
+				in
+				    Typed

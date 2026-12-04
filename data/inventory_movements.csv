@@ -1,0 +1,1598 @@
+movement_id,component_id,movement_date,part,source,movement_type,quantity,unit_cost,order_id
+1,1,2020-05-24,CPU,New,Receipt,1,112.57,
+2,2,2020-05-24,CPU,New,Receipt,1,112.57,
+3,1,2020-05-24,CPU,New,Issue,-1,112.57,1
+4,3,2020-05-24,GPU,New,Receipt,1,189.61,
+5,3,2020-05-24,GPU,New,Issue,-1,189.61,1
+6,4,2020-05-24,RAM,New,Receipt,1,53.32,
+7,5,2020-05-24,RAM,New,Receipt,1,53.32,
+8,4,2020-05-24,RAM,New,Issue,-1,53.32,1
+9,6,2020-05-24,Motherboard,New,Receipt,1,77.02,
+10,6,2020-05-24,Motherboard,New,Issue,-1,77.02,1
+11,7,2020-05-24,Storage,New,Receipt,1,53.32,
+12,8,2020-05-24,Storage,New,Receipt,1,53.32,
+13,7,2020-05-24,Storage,New,Issue,-1,53.32,1
+14,9,2020-05-24,Power supply,New,Receipt,1,53.32,
+15,9,2020-05-24,Power supply,New,Issue,-1,53.32,1
+16,10,2020-05-24,Case,New,Receipt,1,53.34,
+17,11,2020-05-24,Case,New,Receipt,1,53.34,
+18,10,2020-05-24,Case,New,Issue,-1,53.34,1
+19,8,2020-05-27,Storage,New,Issue,-1,53.32,2
+20,11,2020-05-27,Case,New,Issue,-1,53.34,2
+21,2,2020-06-05,CPU,New,Issue,-1,112.57,3
+22,12,2020-06-05,GPU,New,Receipt,1,192.4,
+23,12,2020-06-05,GPU,New,Issue,-1,192.4,3
+24,5,2020-06-05,RAM,New,Issue,-1,53.32,3
+25,13,2020-06-05,Motherboard,New,Receipt,1,78.16,
+26,13,2020-06-05,Motherboard,New,Issue,-1,78.16,3
+27,14,2020-06-05,Storage,New,Receipt,1,54.12,
+28,14,2020-06-05,Storage,New,Issue,-1,54.12,3
+29,15,2020-06-05,Power supply,New,Receipt,1,54.12,
+30,16,2020-06-05,Power supply,New,Receipt,1,54.12,
+31,15,2020-06-05,Power supply,New,Issue,-1,54.12,3
+32,17,2020-06-05,Case,Recovered,Receipt,1,54.11,
+33,17,2020-06-05,Case,Recovered,Issue,-1,54.11,3
+34,18,2020-06-25,CPU,New,Receipt,1,144.15,
+35,19,2020-06-25,CPU,New,Receipt,1,144.15,
+36,18,2020-06-25,CPU,New,Issue,-1,144.15,4
+37,20,2020-06-25,GPU,New,Receipt,1,242.77,
+38,20,2020-06-25,GPU,New,Issue,-1,242.77,4
+39,21,2020-06-25,RAM,New,Receipt,1,68.28,
+40,21,2020-06-25,RAM,New,Issue,-1,68.28,4
+41,22,2020-06-25,Motherboard,Recovered,Receipt,1,98.63,
+42,22,2020-06-25,Motherboard,Recovered,Issue,-1,98.63,4
+43,23,2020-06-25,Storage,New,Receipt,1,68.28,
+44,23,2020-06-25,Storage,New,Issue,-1,68.28,4
+45,16,2020-06-25,Power supply,New,Issue,-1,54.12,4
+46,24,2020-06-25,Case,New,Receipt,1,68.26,
+47,24,2020-06-25,Case,New,Issue,-1,68.26,4
+48,19,2020-07-11,CPU,New,Issue,-1,144.15,5
+49,25,2020-07-11,GPU,New,Receipt,1,247.64,
+50,25,2020-07-11,GPU,New,Issue,-1,247.64,5
+51,26,2020-07-11,RAM,New,Receipt,1,69.65,
+52,27,2020-07-11,RAM,New,Receipt,1,69.65,
+53,26,2020-07-11,RAM,New,Issue,-1,69.65,5
+54,28,2020-07-11,Motherboard,New,Receipt,1,100.6,
+55,28,2020-07-11,Motherboard,New,Issue,-1,100.6,5
+56,29,2020-07-11,Storage,New,Receipt,1,69.65,
+57,29,2020-07-11,Storage,New,Issue,-1,69.65,5
+58,30,2020-07-11,Power supply,New,Receipt,1,69.65,
+59,30,2020-07-11,Power supply,New,Issue,-1,69.65,5
+60,31,2020-07-11,Case,New,Receipt,1,69.63,
+61,31,2020-07-11,Case,New,Issue,-1,69.63,5
+62,32,2020-07-31,CPU,New,Receipt,1,116.71,
+63,32,2020-07-31,CPU,New,Issue,-1,116.71,6
+64,33,2020-07-31,GPU,New,Receipt,1,196.56,
+65,33,2020-07-31,GPU,New,Issue,-1,196.56,6
+66,27,2020-07-31,RAM,New,Issue,-1,69.65,6
+67,34,2020-07-31,Motherboard,New,Receipt,1,79.85,
+68,35,2020-07-31,Motherboard,New,Receipt,1,79.85,
+69,34,2020-07-31,Motherboard,New,Issue,-1,79.85,6
+70,36,2020-07-31,Storage,New,Receipt,1,55.28,
+71,37,2020-07-31,Storage,New,Receipt,1,55.28,
+72,36,2020-07-31,Storage,New,Issue,-1,55.28,6
+73,38,2020-07-31,Power supply,New,Receipt,1,55.28,
+74,39,2020-07-31,Power supply,New,Receipt,1,55.28,
+75,38,2020-07-31,Power supply,New,Issue,-1,55.28,6
+76,40,2020-07-31,Case,New,Receipt,1,55.27,
+77,40,2020-07-31,Case,New,Issue,-1,55.27,6
+78,37,2020-08-16,Storage,New,Issue,-1,55.28,7
+79,41,2020-08-16,GPU,New,Receipt,1,86.11,
+80,41,2020-08-16,GPU,New,Issue,-1,86.11,7
+81,39,2020-08-17,Power supply,New,Issue,-1,55.28,8
+82,42,2020-08-17,RAM,New,Receipt,1,121.5,
+83,43,2020-08-17,RAM,New,Receipt,1,121.5,
+84,42,2020-08-17,RAM,New,Issue,-1,121.5,8
+85,44,2020-09-29,CPU,New,Receipt,1,113.09,
+86,44,2020-09-29,CPU,New,Issue,-1,113.09,9
+87,45,2020-10-02,CPU,New,Receipt,1,127.88,
+88,45,2020-10-02,CPU,New,Issue,-1,127.88,10
+89,46,2020-10-02,GPU,New,Receipt,1,215.38,
+90,47,2020-10-02,GPU,New,Receipt,1,215.38,
+91,46,2020-10-02,GPU,New,Issue,-1,215.38,10
+92,43,2020-10-02,RAM,New,Issue,-1,121.5,10
+93,35,2020-10-02,Motherboard,New,Issue,-1,79.85,10
+94,48,2020-10-02,Storage,New,Receipt,1,60.57,
+95,48,2020-10-02,Storage,New,Issue,-1,60.57,10
+96,49,2020-10-02,Power supply,New,Receipt,1,60.57,
+97,49,2020-10-02,Power supply,New,Issue,-1,60.57,10
+98,50,2020-10-02,Case,New,Receipt,1,60.59,
+99,50,2020-10-02,Case,New,Issue,-1,60.59,10
+100,51,2020-10-31,CPU,New,Receipt,1,123.82,
+101,51,2020-10-31,CPU,New,Issue,-1,123.82,11
+102,47,2020-10-31,GPU,New,Issue,-1,215.38,11
+103,52,2020-10-31,RAM,New,Receipt,1,58.65,
+104,53,2020-10-31,RAM,New,Receipt,1,58.65,
+105,52,2020-10-31,RAM,New,Issue,-1,58.65,11
+106,54,2020-10-31,Motherboard,New,Receipt,1,84.71,
+107,54,2020-10-31,Motherboard,New,Issue,-1,84.71,11
+108,55,2020-10-31,Storage,Recovered,Receipt,1,58.65,
+109,56,2020-10-31,Storage,Recovered,Receipt,1,58.65,
+110,55,2020-10-31,Storage,Recovered,Issue,-1,58.65,11
+111,57,2020-10-31,Power supply,New,Receipt,1,58.65,
+112,57,2020-10-31,Power supply,New,Issue,-1,58.65,11
+113,58,2020-10-31,Case,New,Receipt,1,58.65,
+114,59,2020-10-31,Case,New,Receipt,1,58.65,
+115,58,2020-10-31,Case,New,Issue,-1,58.65,11
+116,60,2020-11-06,GPU,New,Receipt,1,40.81,
+117,61,2020-11-06,GPU,New,Receipt,1,40.81,
+118,60,2020-11-06,GPU,New,Issue,-1,40.81,12
+119,62,2020-11-06,Motherboard,New,Receipt,1,16.58,
+120,62,2020-11-06,Motherboard,New,Issue,-1,16.58,12
+121,63,2020-11-06,Storage,New,Receipt,1,55.67,
+122,63,2020-11-06,Storage,New,Issue,-1,55.67,13
+123,64,2020-11-06,Power supply,New,Receipt,1,55.66,
+124,65,2020-11-06,Power supply,New,Receipt,1,55.66,
+125,64,2020-11-06,Power supply,New,Issue,-1,55.66,13
+126,59,2020-11-11,Case,New,Issue,-1,58.65,14
+127,66,2021-01-06,CPU,New,Receipt,1,130.47,
+128,67,2021-01-06,CPU,New,Receipt,1,130.47,
+129,66,2021-01-06,CPU,New,Issue,-1,130.47,15
+130,61,2021-01-06,GPU,New,Issue,-1,40.81,15
+131,53,2021-01-06,RAM,New,Issue,-1,58.65,15
+132,68,2021-01-06,Motherboard,New,Receipt,1,89.28,
+133,68,2021-01-06,Motherboard,New,Issue,-1,89.28,15
+134,69,2021-01-06,Storage,New,Receipt,1,61.81,
+135,69,2021-01-06,Storage,New,Issue,-1,61.81,15
+136,65,2021-01-06,Power supply,New,Issue,-1,55.66,15
+137,70,2021-01-06,Case,New,Receipt,1,61.8,
+138,71,2021-01-06,Case,New,Receipt,1,61.8,
+139,70,2021-01-06,Case,New,Issue,-1,61.8,15
+140,72,2021-01-25,GPU,New,Receipt,1,54.98,
+141,73,2021-01-25,GPU,New,Receipt,1,54.98,
+142,72,2021-01-25,GPU,New,Issue,-1,54.98,16
+143,71,2021-01-25,Case,New,Issue,-1,61.8,16
+144,67,2021-01-29,CPU,New,Issue,-1,130.47,17
+145,73,2021-01-29,GPU,New,Issue,-1,54.98,17
+146,74,2021-01-29,RAM,New,Receipt,1,86.01,
+147,75,2021-01-29,RAM,New,Receipt,1,86.01,
+148,74,2021-01-29,RAM,New,Issue,-1,86.01,17
+149,76,2021-01-29,Motherboard,New,Receipt,1,124.24,
+150,77,2021-01-29,Motherboard,New,Receipt,1,124.24,
+151,76,2021-01-29,Motherboard,New,Issue,-1,124.24,17
+152,78,2021-01-29,Storage,New,Receipt,1,86.01,
+153,78,2021-01-29,Storage,New,Issue,-1,86.01,17
+154,79,2021-01-29,Power supply,New,Receipt,1,86.01,
+155,80,2021-01-29,Power supply,New,Receipt,1,86.01,
+156,79,2021-01-29,Power supply,New,Issue,-1,86.01,17
+157,81,2021-01-29,Case,Recovered,Receipt,1,86.0,
+158,82,2021-01-29,Case,Recovered,Receipt,1,86.0,
+159,81,2021-01-29,Case,Recovered,Issue,-1,86.0,17
+160,83,2021-02-27,GPU,New,Receipt,1,169.34,
+161,83,2021-02-27,GPU,New,Issue,-1,169.34,18
+162,84,2021-03-12,CPU,Recovered,Receipt,1,121.81,
+163,85,2021-03-12,CPU,Recovered,Receipt,1,121.81,
+164,84,2021-03-12,CPU,Recovered,Issue,-1,121.81,19
+165,86,2021-03-12,GPU,New,Receipt,1,205.14,
+166,87,2021-03-12,GPU,New,Receipt,1,205.14,
+167,86,2021-03-12,GPU,New,Issue,-1,205.14,19
+168,75,2021-03-12,RAM,New,Issue,-1,86.01,19
+169,77,2021-03-12,Motherboard,New,Issue,-1,124.24,19
+170,88,2021-03-12,Storage,New,Receipt,1,57.69,
+171,89,2021-03-12,Storage,New,Receipt,1,57.69,
+172,88,2021-03-12,Storage,New,Issue,-1,57.69,19
+173,80,2021-03-12,Power supply,New,Issue,-1,86.01,19
+174,90,2021-03-12,Case,New,Receipt,1,57.71,
+175,91,2021-03-12,Case,New,Receipt,1,57.71,
+176,90,2021-03-12,Case,New,Issue,-1,57.71,19
+177,87,2021-04-02,GPU,New,Issue,-1,205.14,20
+178,92,2021-04-19,CPU,New,Receipt,1,105.79,
+179,92,2021-04-19,CPU,New,Issue,-1,105.79,21
+180,93,2021-04-19,GPU,New,Receipt,1,178.17,
+181,93,2021-04-19,GPU,New,Issue,-1,178.17,21
+182,94,2021-04-19,RAM,New,Receipt,1,50.11,
+183,94,2021-04-19,RAM,New,Issue,-1,50.11,21
+184,95,2021-04-19,Motherboard,New,Receipt,1,72.38,
+185,95,2021-04-19,Motherboard,New,Issue,-1,72.38,21
+186,89,2021-04-19,Storage,New,Issue,-1,57.69,21
+187,96,2021-04-19,Power supply,New,Receipt,1,50.11,
+188,97,2021-04-19,Power supply,New,Receipt,1,50.11,
+189,96,2021-04-19,Power supply,New,Issue,-1,50.11,21
+190,91,2021-04-19,Case,New,Issue,-1,57.71,21
+191,98,2021-05-07,CPU,New,Receipt,1,123.49,
+192,98,2021-05-07,CPU,New,Issue,-1,123.49,22
+193,99,2021-05-07,GPU,New,Receipt,1,207.99,
+194,100,2021-05-07,GPU,New,Receipt,1,207.99,
+195,99,2021-05-07,GPU,New,Issue,-1,207.99,22
+196,101,2021-05-07,RAM,New,Receipt,1,58.5,
+197,101,2021-05-07,RAM,New,Issue,-1,58.5,22
+198,102,2021-05-07,Motherboard,New,Receipt,1,84.49,
+199,102,2021-05-07,Motherboard,New,Issue,-1,84.49,22
+200,103,2021-05-07,Storage,New,Receipt,1,58.5,
+201,103,2021-05-07,Storage,New,Issue,-1,58.5,22
+202,97,2021-05-07,Power supply,New,Issue,-1,50.11,22
+203,104,2021-05-07,Case,New,Receipt,1,58.5,
+204,104,2021-05-07,Case,New,Issue,-1,58.5,22
+205,105,2021-05-15,CPU,New,Receipt,1,122.14,
+206,105,2021-05-15,CPU,New,Issue,-1,122.14,23
+207,106,2021-05-15,CPU,New,Receipt,1,173.65,
+208,106,2021-05-15,CPU,New,Issue,-1,173.65,24
+209,100,2021-05-15,GPU,New,Issue,-1,207.99,24
+210,107,2021-05-15,RAM,New,Receipt,1,82.26,
+211,107,2021-05-15,RAM,New,Issue,-1,82.26,24
+212,108,2021-05-15,Motherboard,Recovered,Receipt,1,118.82,
+213,109,2021-05-15,Motherboard,Recovered,Receipt,1,118.82,
+214,108,2021-05-15,Motherboard,Recovered,Issue,-1,118.82,24
+215,110,2021-05-15,Storage,New,Receipt,1,82.26,
+216,111,2021-05-15,Storage,New,Receipt,1,82.26,
+217,110,2021-05-15,Storage,New,Issue,-1,82.26,24
+218,112,2021-05-15,Power supply,New,Receipt,1,82.26,
+219,113,2021-05-15,Power supply,New,Receipt,1,82.26,
+220,112,2021-05-15,Power supply,New,Issue,-1,82.26,24
+221,114,2021-05-15,Case,New,Receipt,1,82.24,
+222,114,2021-05-15,Case,New,Issue,-1,82.24,24
+223,115,2021-05-17,Motherboard,New,Receipt,1,143.93,
+224,115,2021-05-17,Motherboard,New,Issue,-1,143.93,25
+225,111,2021-05-17,Storage,New,Issue,-1,82.26,25
+226,116,2021-06-11,CPU,New,Receipt,1,113.19,
+227,116,2021-06-11,CPU,New,Issue,-1,113.19,26
+228,117,2021-06-11,GPU,New,Receipt,1,190.63,
+229,118,2021-06-11,GPU,New,Receipt,1,190.63,
+230,117,2021-06-11,GPU,New,Issue,-1,190.63,26
+231,119,2021-06-11,RAM,New,Receipt,1,53.61,
+232,119,2021-06-11,RAM,New,Issue,-1,53.61,26
+233,120,2021-06-11,Motherboard,New,Receipt,1,77.45,
+234,120,2021-06-11,Motherboard,New,Issue,-1,77.45,26
+235,56,2021-06-11,Storage,Recovered,Issue,-1,58.65,26
+236,113,2021-06-11,Power supply,New,Issue,-1,82.26,26
+237,121,2021-06-11,Case,New,Receipt,1,53.62,
+238,121,2021-06-11,Case,New,Issue,-1,53.62,26
+239,122,2021-06-11,Motherboard,New,Receipt,1,204.46,
+240,123,2021-06-11,Motherboard,New,Receipt,1,204.46,
+241,122,2021-06-11,Motherboard,New,Issue,-1,204.46,27
+242,124,2021-07-15,Case,New,Receipt,1,35.9,
+243,124,2021-07-15,Case,New,Issue,-1,35.9,28
+244,123,2021-07-15,Motherboard,New,Issue,-1,204.46,28
+245,125,2021-07-22,CPU,New,Receipt,1,144.26,
+246,125,2021-07-22,CPU,New,Issue,-1,144.26,29
+247,118,2021-07-22,GPU,New,Issue,-1,190.63,29
+248,126,2021-07-22,RAM,Recovered,Receipt,1,68.33,
+249,126,2021-07-22,RAM,Recovered,Issue,-1,68.33,29
+250,127,2021-07-22,Motherboard,New,Receipt,1,98.7,
+251,127,2021-07-22,Motherboard,New,Issue,-1,98.7,29
+252,128,2021-07-22,Storage,New,Receipt,1,68.33,
+253,129,2021-07-22,Storage,New,Receipt,1,68.33,
+254,128,2021-07-22,Storage,New,Issue,-1,68.33,29
+255,130,2021-07-22,Power supply,New,Receipt,1,68.33,
+256,130,2021-07-22,Power supply,New,Issue,-1,68.33,29
+257,131,2021-07-22,Case,New,Receipt,1,68.31,
+258,132,2021-07-22,Case,New,Receipt,1,68.31,
+259,131,2021-07-22,Case,New,Issue,-1,68.31,29
+260,133,2021-08-05,CPU,New,Receipt,1,138.23,
+261,133,2021-08-05,CPU,New,Issue,-1,138.23,30
+262,134,2021-08-05,GPU,New,Receipt,1,232.81,
+263,134,2021-08-05,GPU,New,Issue,-1,232.81,30
+264,135,2021-08-05,RAM,New,Receipt,1,65.47,
+265,135,2021-08-05,RAM,New,Issue,-1,65.47,30
+266,136,2021-08-05,Motherboard,New,Receipt,1,94.58,
+267,136,2021-08-05,Motherboard,New,Issue,-1,94.58,30
+268,129,2021-08-05,Storage,New,Issue,-1,68.33,30
+269,137,2021-08-05,Power supply,New,Receipt,1,65.47,
+270,137,2021-08-05,Power supply,New,Issue,-1,65.47,30
+271,132,2021-08-05,Case,New,Issue,-1,68.31,30
+272,138,2021-08-21,CPU,New,Receipt,1,131.79,
+273,138,2021-08-21,CPU,New,Issue,-1,131.79,31
+274,139,2021-08-21,GPU,New,Receipt,1,221.97,
+275,139,2021-08-21,GPU,New,Issue,-1,221.97,31
+276,140,2021-08-21,RAM,Recovered,Receipt,1,62.43,
+277,140,2021-08-21,RAM,Recovered,Issue,-1,62.43,31
+278,141,2021-08-21,Motherboard,New,Receipt,1,90.17,
+279,141,2021-08-21,Motherboard,New,Issue,-1,90.17,31
+280,142,2021-08-21,Storage,New,Receipt,1,62.43,
+281,143,2021-08-21,Storage,New,Receipt,1,62.43,
+282,142,2021-08-21,Storage,New,Issue,-1,62.43,31
+283,144,2021-08-21,Power supply,New,Receipt,1,62.43,
+284,145,2021-08-21,Power supply,New,Receipt,1,62.43,
+285,144,2021-08-21,Power supply,New,Issue,-1,62.43,31
+286,146,2021-08-21,Case,New,Receipt,1,62.42,
+287,147,2021-08-21,Case,New,Receipt,1,62.42,
+288,146,2021-08-21,Case,New,Issue,-1,62.42,31
+289,143,2021-08-23,Storage,New,Issue,-1,62.43,32
+290,148,2021-09-17,CPU,New,Receipt,1,22.91,
+291,148,2021-09-17,CPU,New,Issue,-1,22.91,33
+292,149,2021-09-17,GPU,New,Receipt,1,38.57,
+293,149,2021-09-17,GPU,New,Issue,-1,38.57,33
+294,150,2021-09-17,RAM,New,Receipt,1,10.84,
+295,150,2021-09-17,RAM,New,Issue,-1,10.84,33
+296,151,2021-09-17,Motherboard,New,Receipt,1,15.67,
+297,151,2021-09-17,Motherboard,New,Issue,-1,15.67,33
+298,152,2021-09-17,Storage,New,Receipt,1,10.84,
+299,153,2021-09-17,Storage,New,Receipt,1,10.84,
+300,152,2021-09-17,Storage,New,Issue,-1,10.84,33
+301,145,2021-09-17,Power supply,New,Issue,-1,62.43,33
+302,147,2021-09-17,Case,New,Issue,-1,62.42,33
+303,153,2021-09-28,Storage,New,Issue,-1,10.84,34
+304,154,2021-09-28,GPU,New,Receipt,1,84.51,
+305,154,2021-09-28,GPU,New,Issue,-1,84.51,34
+306,155,2021-10-26,Storage,New,Receipt,1,108.33,
+307,155,2021-10-26,Storage,New,Issue,-1,108.33,35
+308,156,2021-11-17,CPU,New,Receipt,1,22.52,
+309,156,2021-11-17,CPU,New,Issue,-1,22.52,36
+310,157,2021-11-17,GPU,New,Receipt,1,37.93,
+311,157,2021-11-17,GPU,New,Issue,-1,37.93,36
+312,158,2021-11-18,CPU,New,Receipt,1,55.92,
+313,158,2021-11-18,CPU,New,Issue,-1,55.92,37
+314,159,2021-11-18,GPU,New,Receipt,1,94.18,
+315,159,2021-11-18,GPU,New,Issue,-1,94.18,37
+316,160,2021-11-24,CPU,New,Receipt,1,128.73,
+317,160,2021-11-24,CPU,New,Issue,-1,128.73,38
+318,161,2021-11-24,GPU,Recovered,Receipt,1,216.82,
+319,162,2021-11-24,GPU,Recovered,Receipt,1,216.82,
+320,161,2021-11-24,GPU,Recovered,Issue,-1,216.82,38
+321,163,2021-11-24,RAM,New,Receipt,1,60.98,
+322,163,2021-11-24,RAM,New,Issue,-1,60.98,38
+323,164,2021-11-24,Motherboard,New,Receipt,1,88.08,
+324,165,2021-11-24,Motherboard,New,Receipt,1,88.08,
+325,164,2021-11-24,Motherboard,New,Issue,-1,88.08,38
+326,166,2021-11-24,Storage,New,Receipt,1,60.98,
+327,167,2021-11-24,Storage,New,Receipt,1,60.98,
+328,166,2021-11-24,Storage,New,Issue,-1,60.98,38
+329,168,2021-11-24,Power supply,New,Receipt,1,60.98,
+330,169,2021-11-24,Power supply,New,Receipt,1,60.98,
+331,168,2021-11-24,Power supply,New,Issue,-1,60.98,38
+332,170,2021-11-24,Case,New,Receipt,1,60.97,
+333,170,2021-11-24,Case,New,Issue,-1,60.97,38
+334,171,2021-12-16,CPU,New,Receipt,1,58.43,
+335,171,2021-12-16,CPU,New,Issue,-1,58.43,39
+336,169,2021-12-17,Power supply,New,Issue,-1,60.98,40
+337,172,2022-01-26,Power supply,New,Receipt,1,24.96,
+338,172,2022-01-26,Power supply,New,Issue,-1,24.96,41
+339,165,2022-01-26,Motherboard,New,Issue,-1,88.08,41
+340,173,2022-01-30,CPU,New,Receipt,1,116.14,
+341,173,2022-01-30,CPU,New,Issue,-1,116.14,42
+342,174,2022-01-30,GPU,New,Receipt,1,195.6,
+343,175,2022-01-30,GPU,New,Receipt,1,195.6,
+344,174,2022-01-30,GPU,New,Issue,-1,195.6,42
+345,176,2022-01-30,RAM,Recovered,Receipt,1,55.01,
+346,177,2022-01-30,RAM,Recovered,Receipt,1,55.01,
+347,176,2022-01-30,RAM,Recovered,Issue,-1,55.01,42
+348,178,2022-01-30,Motherboard,New,Receipt,1,79.46,
+349,178,2022-01-30,Motherboard,New,Issue,-1,79.46,42
+350,167,2022-01-30,Storage,New,Issue,-1,60.98,42
+351,179,2022-01-30,Power supply,New,Receipt,1,55.01,
+352,180,2022-01-30,Power supply,New,Receipt,1,55.01,
+353,179,2022-01-30,Power supply,New,Issue,-1,55.01,42
+354,181,2022-01-30,Case,New,Receipt,1,55.01,
+355,182,2022-01-30,Case,New,Receipt,1,55.01,
+356,181,2022-01-30,Case,New,Issue,-1,55.01,42
+357,183,2022-01-31,CPU,New,Receipt,1,119.71,
+358,184,2022-01-31,CPU,New,Receipt,1,119.71,
+359,183,2022-01-31,CPU,New,Issue,-1,119.71,43
+360,175,2022-01-31,GPU,New,Issue,-1,195.6,43
+361,185,2022-01-31,RAM,New,Receipt,1,56.7,
+362,185,2022-01-31,RAM,New,Issue,-1,56.7,43
+363,186,2022-01-31,Motherboard,New,Receipt,1,81.91,
+364,186,2022-01-31,Motherboard,New,Issue,-1,81.91,43
+365,187,2022-01-31,Storage,Recovered,Receipt,1,56.7,
+366,187,2022-01-31,Storage,Recovered,Issue,-1,56.7,43
+367,180,2022-01-31,Power supply,New,Issue,-1,55.01,43
+368,182,2022-01-31,Case,New,Issue,-1,55.01,43
+369,184,2022-02-01,CPU,New,Issue,-1,119.71,44
+370,188,2022-02-11,CPU,New,Receipt,1,145.1,
+371,189,2022-02-11,CPU,New,Receipt,1,145.1,
+372,188,2022-02-11,CPU,New,Issue,-1,145.1,45
+373,190,2022-02-11,GPU,New,Receipt,1,244.39,
+374,190,2022-02-11,GPU,New,Issue,-1,244.39,45
+375,191,2022-02-11,RAM,New,Receipt,1,68.74,
+376,192,2022-02-11,RAM,New,Receipt,1,68.74,
+377,191,2022-02-11,RAM,New,Issue,-1,68.74,45
+378,193,2022-02-11,Motherboard,New,Receipt,1,99.28,
+379,193,2022-02-11,Motherboard,New,Issue,-1,99.28,45
+380,194,2022-02-11,Storage,New,Receipt,1,68.74,
+381,194,2022-02-11,Storage,New,Issue,-1,68.74,45
+382,195,2022-02-11,Power supply,New,Receipt,1,68.74,
+383,195,2022-02-11,Power supply,New,Issue,-1,68.74,45
+384,196,2022-02-11,Case,New,Receipt,1,68.73,
+385,196,2022-02-11,Case,New,Issue,-1,68.73,45
+386,197,2022-02-17,Motherboard,New,Receipt,1,234.22,
+387,197,2022-02-17,Motherboard,New,Issue,-1,234.22,46
+388,198,2022-02-20,Storage,New,Receipt,1,47.88,
+389,198,2022-02-20,Storage,New,Issue,-1,47.88,47
+390,199,2022-02-20,Motherboard,New,Receipt,1,69.16,
+391,199,2022-02-20,Motherboard,New,Issue,-1,69.16,47
+392,200,2022-03-21,Motherboard,New,Receipt,1,83.64,
+393,201,2022-03-21,Motherboard,New,Receipt,1,83.64,
+394,200,2022-03-21,Motherboard,New,Issue,-1,83.64,48
+395,202,2022-05-02,Case,New,Receipt,1,147.94,
+396,203,2022-05-02,Case,New,Receipt,1,147.94,
+397,202,2022-05-02,Case,New,Issue,-1,147.94,49
+398,204,2022-05-02,Power supply,New,Receipt,1,147.93,
+399,204,2022-05-02,Power supply,New,Issue,-1,147.93,49
+400,201,2022-05-08,Motherboard,New,Issue,-1,83.64,50
+401,189,2022-05-23,CPU,New,Issue,-1,145.1,51
+402,205,2022-05-23,GPU,New,Receipt,1,181.95,
+403,205,2022-05-23,GPU,New,Issue,-1,181.95,51
+404,192,2022-05-23,RAM,New,Issue,-1,68.74,51
+405,206,2022-05-23,Motherboard,New,Receipt,1,73.92,
+406,206,2022-05-23,Motherboard,New,Issue,-1,73.92,51
+407,207,2022-05-23,Storage,Recovered,Receipt,1,51.18,
+408,208,2022-05-23,Storage,Recovered,Receipt,1,51.18,
+409,207,2022-05-23,Storage,Recovered,Issue,-1,51.18,51
+410,209,2022-05-23,Power supply,New,Receipt,1,51.18,
+411,209,2022-05-23,Power supply,New,Issue,-1,51.18,51
+412,203,2022-05-23,Case,New,Issue,-1,147.94,51
+413,210,2022-05-27,CPU,New,Receipt,1,146.41,
+414,211,2022-05-27,CPU,New,Receipt,1,146.41,
+415,210,2022-05-27,CPU,New,Issue,-1,146.41,52
+416,212,2022-05-27,GPU,New,Receipt,1,246.58,
+417,212,2022-05-27,GPU,New,Issue,-1,246.58,52
+418,213,2022-05-27,RAM,New,Receipt,1,69.35,
+419,213,2022-05-27,RAM,New,Issue,-1,69.35,52
+420,214,2022-05-27,Motherboard,New,Receipt,1,100.18,
+421,214,2022-05-27,Motherboard,New,Issue,-1,100.18,52
+422,215,2022-05-27,Storage,New,Receipt,1,69.35,
+423,215,2022-05-27,Storage,New,Issue,-1,69.35,52
+424,216,2022-05-27,Power supply,New,Receipt,1,69.35,
+425,217,2022-05-27,Power supply,New,Receipt,1,69.35,
+426,216,2022-05-27,Power supply,New,Issue,-1,69.35,52
+427,218,2022-05-27,Case,New,Receipt,1,69.35,
+428,219,2022-05-27,Case,New,Receipt,1,69.35,
+429,218,2022-05-27,Case,New,Issue,-1,69.35,52
+430,211,2022-06-23,CPU,New,Issue,-1,146.41,53
+431,220,2022-06-23,GPU,New,Receipt,1,252.54,
+432,221,2022-06-23,GPU,New,Receipt,1,252.54,
+433,220,2022-06-23,GPU,New,Issue,-1,252.54,53
+434,222,2022-06-23,RAM,New,Receipt,1,71.02,
+435,223,2022-06-23,RAM,New,Receipt,1,71.02,
+436,222,2022-06-23,RAM,New,Issue,-1,71.02,53
+437,224,2022-06-23,Motherboard,New,Receipt,1,102.6,
+438,224,2022-06-23,Motherboard,New,Issue,-1,102.6,53
+439,225,2022-06-23,Storage,New,Receipt,1,71.02,
+440,226,2022-06-23,Storage,New,Receipt,1,71.02,
+441,225,2022-06-23,Storage,New,Issue,-1,71.02,53
+442,217,2022-06-23,Power supply,New,Issue,-1,69.35,53
+443,219,2022-06-23,Case,New,Issue,-1,69.35,53
+444,227,2022-07-19,CPU,New,Receipt,1,118.96,
+445,227,2022-07-19,CPU,New,Issue,-1,118.96,54
+446,221,2022-07-19,GPU,New,Issue,-1,252.54,54
+447,223,2022-07-19,RAM,New,Issue,-1,71.02,54
+448,228,2022-07-19,Motherboard,New,Receipt,1,81.39,
+449,228,2022-07-19,Motherboard,New,Issue,-1,81.39,54
+450,226,2022-07-19,Storage,New,Issue,-1,71.02,54
+451,229,2022-07-19,Power supply,New,Receipt,1,56.34,
+452,229,2022-07-19,Power supply,New,Issue,-1,56.34,54
+453,82,2022-07-19,Case,Recovered,Issue,-1,86.0,54
+454,230,2022-08-09,CPU,New,Receipt,1,168.82,
+455,230,2022-08-09,CPU,New,Issue,-1,168.82,55
+456,231,2022-08-09,GPU,New,Receipt,1,284.33,
+457,231,2022-08-09,GPU,New,Issue,-1,284.33,55
+458,232,2022-08-09,RAM,New,Receipt,1,79.96,
+459,232,2022-08-09,RAM,New,Issue,-1,79.96,55
+460,233,2022-08-09,Motherboard,New,Receipt,1,115.51,
+461,234,2022-08-09,Motherboard,New,Receipt,1,115.51,
+462,233,2022-08-09,Motherboard,New,Issue,-1,115.51,55
+463,235,2022-08-09,Storage,New,Receipt,1,79.96,
+464,235,2022-08-09,Storage,New,Issue,-1,79.96,55
+465,236,2022-08-09,Power supply,New,Receipt,1,79.96,
+466,237,2022-08-09,Power supply,New,Receipt,1,79.96,
+467,236,2022-08-09,Power supply,New,Issue,-1,79.96,55
+468,238,2022-08-09,Case,New,Receipt,1,79.97,
+469,238,2022-08-09,Case,New,Issue,-1,79.97,55
+470,239,2022-08-15,CPU,New,Receipt,1,104.4,
+471,239,2022-08-15,CPU,New,Issue,-1,104.4,56
+472,240,2022-08-15,GPU,New,Receipt,1,175.82,
+473,240,2022-08-15,GPU,New,Issue,-1,175.82,56
+474,241,2022-08-15,RAM,New,Receipt,1,49.45,
+475,241,2022-08-15,RAM,New,Issue,-1,49.45,56
+476,234,2022-08-15,Motherboard,New,Issue,-1,115.51,56
+477,242,2022-08-15,Storage,New,Receipt,1,49.45,
+478,242,2022-08-15,Storage,New,Issue,-1,49.45,56
+479,237,2022-08-15,Power supply,New,Issue,-1,79.96,56
+480,243,2022-08-15,Case,New,Receipt,1,49.47,
+481,244,2022-08-15,Case,New,Receipt,1,49.47,
+482,243,2022-08-15,Case,New,Issue,-1,49.47,56
+483,245,2022-08-18,CPU,New,Receipt,1,148.54,
+484,246,2022-08-18,CPU,New,Receipt,1,148.54,
+485,245,2022-08-18,CPU,New,Issue,-1,148.54,57
+486,247,2022-08-18,GPU,New,Receipt,1,250.17,
+487,247,2022-08-18,GPU,New,Issue,-1,250.17,57
+488,248,2022-08-18,RAM,New,Receipt,1,70.36,
+489,249,2022-08-18,RAM,New,Receipt,1,70.36,
+490,248,2022-08-18,RAM,New,Issue,-1,70.36,57
+491,250,2022-08-18,Motherboard,New,Receipt,1,101.63,
+492,250,2022-08-18,Motherboard,New,Issue,-1,101.63,57
+493,251,2022-08-18,Storage,New,Receipt,1,70.36,
+494,251,2022-08-18,Storage,New,Issue,-1,70.36,57
+495,252,2022-08-18,Power supply,New,Receipt,1,70.36,
+496,253,2022-08-18,Power supply,New,Receipt,1,70.36,
+497,252,2022-08-18,Power supply,New,Issue,-1,70.36,57
+498,244,2022-08-18,Case,New,Issue,-1,49.47,57
+499,246,2022-08-28,CPU,New,Issue,-1,148.54,58
+500,254,2022-08-28,GPU,New,Receipt,1,223.5,
+501,254,2022-08-28,GPU,New,Issue,-1,223.5,58
+502,249,2022-08-28,RAM,New,Issue,-1,70.36,58
+503,255,2022-08-28,Motherboard,New,Receipt,1,90.8,
+504,255,2022-08-28,Motherboard,New,Issue,-1,90.8,58
+505,256,2022-08-28,Storage,New,Receipt,1,62.86,
+506,256,2022-08-28,Storage,New,Issue,-1,62.86,58
+507,253,2022-08-28,Power supply,New,Issue,-1,70.36,58
+508,257,2022-08-28,Case,New,Receipt,1,62.86,
+509,257,2022-08-28,Case,New,Issue,-1,62.86,58
+510,85,2022-09-04,CPU,Recovered,Issue,-1,121.81,59
+511,258,2022-09-04,GPU,New,Receipt,1,243.36,
+512,258,2022-09-04,GPU,New,Issue,-1,243.36,59
+513,259,2022-09-04,RAM,New,Receipt,1,68.44,
+514,259,2022-09-04,RAM,New,Issue,-1,68.44,59
+515,260,2022-09-04,Motherboard,New,Receipt,1,98.87,
+516,261,2022-09-04,Motherboard,New,Receipt,1,98.87,
+517,260,2022-09-04,Motherboard,New,Issue,-1,98.87,59
+518,262,2022-09-04,Storage,New,Receipt,1,68.44,
+519,262,2022-09-04,Storage,New,Issue,-1,68.44,59
+520,263,2022-09-04,Power supply,New,Receipt,1,68.44,
+521,264,2022-09-04,Power supply,New,Receipt,1,68.44,
+522,263,2022-09-04,Power supply,New,Issue,-1,68.44,59
+523,265,2022-09-04,Case,New,Receipt,1,68.44,
+524,266,2022-09-04,Case,New,Receipt,1,68.44,
+525,265,2022-09-04,Case,New,Issue,-1,68.44,59
+526,266,2022-09-29,Case,New,Issue,-1,68.44,60
+527,267,2022-10-04,CPU,New,Receipt,1,149.91,
+528,267,2022-10-04,CPU,New,Issue,-1,149.91,61
+529,268,2022-10-04,GPU,New,Receipt,1,252.48,
+530,268,2022-10-04,GPU,New,Issue,-1,252.48,61
+531,269,2022-10-04,RAM,New,Receipt,1,71.01,
+532,270,2022-10-04,RAM,New,Receipt,1,71.01,
+533,269,2022-10-04,RAM,New,Issue,-1,71.01,61
+534,261,2022-10-04,Motherboard,New,Issue,-1,98.87,61
+535,271,2022-10-04,Storage,New,Receipt,1,71.01,
+536,272,2022-10-04,Storage,New,Receipt,1,71.01,
+537,271,2022-10-04,Storage,New,Issue,-1,71.01,61
+538,264,2022-10-04,Power supply,New,Issue,-1,68.44,61
+539,273,2022-10-04,Case,New,Receipt,1,71.01,
+540,273,2022-10-04,Case,New,Issue,-1,71.01,61
+541,272,2022-10-09,Storage,New,Issue,-1,71.01,62
+542,274,2022-10-09,Case,New,Receipt,1,134.92,
+543,274,2022-10-09,Case,New,Issue,-1,134.92,62
+544,275,2022-10-12,CPU,New,Receipt,1,144.7,
+545,275,2022-10-12,CPU,New,Issue,-1,144.7,63
+546,276,2022-10-12,GPU,New,Receipt,1,243.71,
+547,276,2022-10-12,GPU,New,Issue,-1,243.71,63
+548,177,2022-10-12,RAM,Recovered,Issue,-1,55.01,63
+549,277,2022-10-12,Motherboard,New,Receipt,1,99.01,
+550,278,2022-10-12,Motherboard,New,Receipt,1,99.01,
+551,277,2022-10-12,Motherboard,New,Issue,-1,99.01,63
+552,279,2022-10-12,Storage,New,Receipt,1,68.54,
+553,279,2022-10-12,Storage,New,Issue,-1,68.54,63
+554,280,2022-10-12,Power supply,New,Receipt,1,68.54,
+555,281,2022-10-12,Power supply,New,Receipt,1,68.54,
+556,280,2022-10-12,Power supply,New,Issue,-1,68.54,63
+557,282,2022-10-12,Case,New,Receipt,1,68.53,
+558,283,2022-10-12,Case,New,Receipt,1,68.53,
+559,282,2022-10-12,Case,New,Issue,-1,68.53,63
+560,270,2022-11-01,RAM,New,Issue,-1,71.01,64
+561,283,2022-11-01,Case,New,Issue,-1,68.53,64
+562,284,2022-12-11,RAM,New,Receipt,1,98.4,
+563,284,2022-12-11,RAM,New,Issue,-1,98.4,65
+564,285,2023-01-02,RAM,New,Receipt,1,60.6,
+565,285,2023-01-02,RAM,New,Issue,-1,60.6,66
+566,281,2023-01-02,Power supply,New,Issue,-1,68.54,66
+567,286,2023-01-19,RAM,New,Receipt,1,207.8,
+568,286,2023-01-19,RAM,New,Issue,-1,207.8,67
+569,287,2023-01-22,CPU,New,Receipt,1,115.32,
+570,288,2023-01-22,CPU,New,Receipt,1,115.32,
+571,287,2023-01-22,CPU,New,Issue,-1,115.32,68
+572,289,2023-01-22,GPU,New,Receipt,1,194.23,
+573,289,2023-01-22,GPU,New,Issue,-1,194.23,68
+574,290,2023-01-22,RAM,New,Receipt,1,54.62,
+575,290,2023-01-22,RAM,New,Issue,-1,54.62,68
+576,278,2023-01-22,Motherboard,New,Issue,-1,99.01,68
+577,291,2023-01-22,Storage,New,Receipt,1,54.62,
+578,291,2023-01-22,Storage,New,Issue,-1,54.62,68
+579,292,2023-01-22,Power supply,New,Receipt,1,54.62,
+580,292,2023-01-22,Power supply,New,Issue,-1,54.62,68
+581,293,2023-01-22,Case,New,Receipt,1,54.63,
+582,294,2023-01-22,Case,New,Receipt,1,54.63,
+583,293,2023-01-22,Case,New,Issue,-1,54.63,68
+584,288,2023-02-05,CPU,New,Issue,-1,115.32,69
+585,295,2023-02-05,GPU,New,Receipt,1,255.42,
+586,295,2023-02-05,GPU,New,Issue,-1,255.42,69
+587,296,2023-02-05,RAM,New,Receipt,1,71.84,
+588,297,2023-02-05,RAM,New,Receipt,1,71.84,
+589,296,2023-02-05,RAM,New,Issue,-1,71.84,69
+590,298,2023-02-05,Motherboard,New,Receipt,1,103.76,
+591,299,2023-02-05,Motherboard,New,Receipt,1,103.76,
+592,298,2023-02-05,Motherboard,New,Issue,-1,103.76,69
+593,300,2023-02-05,Storage,New,Receipt,1,71.84,
+594,300,2023-02-05,Storage,New,Issue,-1,71.84,69
+595,301,2023-02-05,Power supply,New,Receipt,1,71.84,
+596,302,2023-02-05,Power supply,New,Receipt,1,71.84,
+597,301,2023-02-05,Power supply,New,Issue,-1,71.84,69
+598,294,2023-02-05,Case,New,Issue,-1,54.63,69
+599,303,2023-02-25,CPU,New,Receipt,1,161.13,
+600,304,2023-02-25,CPU,New,Receipt,1,161.13,
+601,303,2023-02-25,CPU,New,Issue,-1,161.13,70
+602,305,2023-02-25,GPU,New,Receipt,1,271.38,
+603,306,2023-02-25,GPU,New,Receipt,1,271.38,
+604,305,2023-02-25,GPU,New,Issue,-1,271.38,70
+605,297,2023-02-25,RAM,New,Issue,-1,71.84,70
+606,299,2023-02-25,Motherboard,New,Issue,-1,103.76,70
+607,307,2023-02-25,Storage,New,Receipt,1,76.33,
+608,308,2023-02-25,Storage,New,Receipt,1,76.33,
+609,307,2023-02-25,Storage,New,Issue,-1,76.33,70
+610,302,2023-02-25,Power supply,New,Issue,-1,71.84,70
+611,309,2023-02-25,Case,Recovered,Receipt,1,76.33,
+612,309,2023-02-25,Case,Recovered,Issue,-1,76.33,70
+613,310,2023-03-01,Power supply,New,Receipt,1,96.47,
+614,310,2023-03-01,Power supply,New,Issue,-1,96.47,71
+615,308,2023-03-05,Storage,New,Issue,-1,76.33,72
+616,306,2023-03-25,GPU,New,Issue,-1,271.38,73
+617,311,2023-04-01,Power supply,New,Receipt,1,246.23,
+618,311,2023-04-01,Power supply,New,Issue,-1,246.23,74
+619,312,2023-04-02,Motherboard,New,Receipt,1,114.11,
+620,312,2023-04-02,Motherboard,New,Issue,-1,114.11,75
+621,304,2023-04-08,CPU,New,Issue,-1,161.13,76
+622,313,2023-04-08,GPU,New,Receipt,1,231.55,
+623,313,2023-04-08,GPU,New,Issue,-1,231.55,76
+624,314,2023-04-08,RAM,New,Receipt,1,65.12,
+625,315,2023-04-08,RAM,New,Receipt,1,65.12,
+626,314,2023-04-08,RAM,New,Issue,-1,65.12,76
+627,316,2023-04-08,Motherboard,New,Receipt,1,94.07,
+628,316,2023-04-08,Motherboard,New,Issue,-1,94.07,76
+629,317,2023-04-08,Storage,New,Receipt,1,65.12,
+630,317,2023-04-08,Storage,New,Issue,-1,65.12,76
+631,318,2023-04-08,Power supply,New,Receipt,1,65.12,
+632,318,2023-04-08,Power supply,New,Issue,-1,65.12,76
+633,319,2023-04-08,Case,Recovered,Receipt,1,65.13,
+634,319,2023-04-08,Case,Recovered,Issue,-1,65.13,76
+635,320,2023-04-25,CPU,New,Receipt,1,127.66,
+636,321,2023-04-25,CPU,New,Receipt,1,127.66,
+637,320,2023-04-25,CPU,New,Issue,-1,127.66,77
+638,322,2023-04-25,GPU,New,Receipt,1,215.0,
+639,322,2023-04-25,GPU,New,Issue,-1,215.0,77
+640,315,2023-04-25,RAM,New,Issue,-1,65.12,77
+641,109,2023-04-25,Motherboard,Recovered,Issue,-1,118.82,77
+642,323,2023-04-25,Storage,New,Receipt,1,60.47,
+643,323,2023-04-25,Storage,New,Issue,-1,60.47,77
+644,324,2023-04-25,Power supply,New,Receipt,1,60.47,
+645,324,2023-04-25,Power supply,New,Issue,-1,60.47,77
+646,325,2023-04-25,Case,New,Receipt,1,60.47,
+647,325,2023-04-25,Case,New,Issue,-1,60.47,77
+648,326,2023-05-08,Case,New,Receipt,1,239.06,
+649,326,2023-05-08,Case,New,Issue,-1,239.06,78
+650,327,2023-05-14,Storage,New,Receipt,1,43.48,
+651,327,2023-05-14,Storage,New,Issue,-1,43.48,79
+652,321,2023-05-14,CPU,New,Issue,-1,127.66,79
+653,328,2023-05-23,CPU,Recovered,Receipt,1,109.77,
+654,328,2023-05-23,CPU,Recovered,Issue,-1,109.77,80
+655,329,2023-05-23,GPU,New,Receipt,1,184.88,
+656,329,2023-05-23,GPU,New,Issue,-1,184.88,80
+657,330,2023-05-23,RAM,New,Receipt,1,52.0,
+658,331,2023-05-23,RAM,New,Receipt,1,52.0,
+659,330,2023-05-23,RAM,New,Issue,-1,52.0,80
+660,332,2023-05-23,Motherboard,New,Receipt,1,75.11,
+661,332,2023-05-23,Motherboard,New,Issue,-1,75.11,80
+662,333,2023-05-23,Storage,New,Receipt,1,52.0,
+663,333,2023-05-23,Storage,New,Issue,-1,52.0,80
+664,334,2023-05-23,Power supply,New,Receipt,1,52.0,
+665,335,2023-05-23,Power supply,New,Receipt,1,52.0,
+666,334,2023-05-23,Power supply,New,Issue,-1,52.0,80
+667,336,2023-05-23,Case,New,Receipt,1,51.99,
+668,336,2023-05-23,Case,New,Issue,-1,51.99,80
+669,337,2023-06-05,CPU,New,Receipt,1,39.69,
+670,337,2023-06-05,CPU,New,Issue,-1,39.69,81
+671,338,2023-06-05,Motherboard,New,Receipt,1,27.15,
+672,339,2023-06-05,Motherboard,New,Receipt,1,27.15,
+673,338,2023-06-05,Motherboard,New,Issue,-1,27.15,81
+674,340,2023-06-17,CPU,Recovered,Receipt,1,135.73,
+675,341,2023-06-17,CPU,Recovered,Receipt,1,135.73,
+676,340,2023-06-17,CPU,Recovered,Issue,-1,135.73,82
+677,342,2023-06-17,GPU,New,Receipt,1,228.59,
+678,342,2023-06-17,GPU,New,Issue,-1,228.59,82
+679,331,2023-06-17,RAM,New,Issue,-1,52.0,82
+680,339,2023-06-17,Motherboard,New,Issue,-1,27.15,82
+681,343,2023-06-17,Storage,New,Receipt,1,64.3,
+682,343,2023-06-17,Storage,New,Issue,-1,64.3,82
+683,335,2023-06-17,Power supply,New,Issue,-1,52.0,82
+684,344,2023-06-17,Case,New,Receipt,1,64.28,
+685,345,2023-06-17,Case,New,Receipt,1,64.28,
+686,344,2023-06-17,Case,New,Issue,-1,64.28,82
+687,345,2023-06-19,Case,New,Issue,-1,64.28,83
+688,346,2023-06-19,Motherboard,New,Receipt,1,65.78,
+689,347,2023-06-19,Motherboard,New,Receipt,1,65.78,
+690,346,2023-06-19,Motherboard,New,Issue,-1,65.78,83
+691,347,2023-06-19,Motherboard,New,Issue,-1,65.78,84
+692,348,2023-06-19,Storage,New,Receipt,1,92.17,
+693,349,2023-06-19,Storage,New,Receipt,1,92.17,
+694,348,2023-06-19,Storage,New,Issue,-1,92.17,84
+695,350,2023-06-26,CPU,New,Receipt,1,129.56,
+696,351,2023-06-26,CPU,New,Receipt,1,129.56,
+697,350,2023-06-26,CPU,New,Issue,-1,129.56,85
+698,352,2023-06-26,GPU,New,Receipt,1,218.2,
+699,352,2023-06-26,GPU,New,Issue,-1,218.2,85
+700,353,2023-06-26,RAM,Recovered,Receipt,1,61.37,
+701,353,2023-06-26,RAM,Recovered,Issue,-1,61.37,85
+702,354,2023-06-26,Motherboard,New,Receipt,1,88.64,
+703,354,2023-06-26,Motherboard,New,Issue,-1,88.64,85
+704,349,2023-06-26,Storage,New,Issue,-1,92.17,85
+705,355,2023-06-26,Power supply,New,Receipt,1,61.37,
+706,356,2023-06-26,Power supply,New,Receipt,1,61.37,
+707,355,2023-06-26,Power supply,New,Issue,-1,61.37,85
+708,357,2023-06-26,Case,New,Receipt,1,61.37,
+709,358,2023-06-26,Case,New,Receipt,1,61.37,
+710,357,2023-06-26,Case,New,Issue,-1,61.37,85
+711,351,2023-06-29,CPU,New,Issue,-1,129.56,86
+712,359,2023-06-29,GPU,New,Receipt,1,222.75,
+713,359,2023-06-29,GPU,New,Issue,-1,222.75,86
+714,360,2023-06-29,RAM,New,Receipt,1,62.65,
+715,360,2023-06-29,RAM,New,Issue,-1,62.65,86
+716,361,2023-06-29,Motherboard,New,Receipt,1,90.49,
+717,362,2023-06-29,Motherboard,New,Receipt,1,90.49,
+718,361,2023-06-29,Motherboard,New,Issue,-1,90.49,86
+719,363,2023-06-29,Storage,New,Receipt,1,62.65,
+720,363,2023-06-29,Storage,New,Issue,-1,62.65,86
+721,356,2023-06-29,Power supply,New,Issue,-1,61.37,86
+722,358,2023-06-29,Case,New,Issue,-1,61.37,86
+723,364,2023-07-03,CPU,New,Receipt,1,120.37,
+724,365,2023-07-03,CPU,New,Receipt,1,120.37,
+725,364,2023-07-03,CPU,New,Issue,-1,120.37,87
+726,366,2023-07-03,GPU,New,Receipt,1,202.71,
+727,366,2023-07-03,GPU,New,Issue,-1,202.71,87
+728,367,2023-07-03,RAM,New,Receipt,1,57.02,
+729,368,2023-07-03,RAM,New,Receipt,1,57.02,
+730,367,2023-07-03,RAM,New,Issue,-1,57.02,87
+731,369,2023-07-03,Motherboard,Recovered,Receipt,1,82.36,
+732,370,2023-07-03,Motherboard,Recovered,Receipt,1,82.36,
+733,369,2023-07-03,Motherboard,Recovered,Issue,-1,82.36,87
+734,371,2023-07-03,Storage,New,Receipt,1,57.02,
+735,372,2023-07-03,Storage,New,Receipt,1,57.02,
+736,371,2023-07-03,Storage,New,Issue,-1,57.02,87
+737,373,2023-07-03,Power supply,New,Receipt,1,57.02,
+738,373,2023-07-03,Power supply,New,Issue,-1,57.02,87
+739,374,2023-07-03,Case,New,Receipt,1,57.01,
+740,374,2023-07-03,Case,New,Issue,-1,57.01,87
+741,341,2023-07-24,CPU,Recovered,Issue,-1,135.73,88
+742,375,2023-07-24,GPU,New,Receipt,1,215.52,
+743,375,2023-07-24,GPU,New,Issue,-1,215.52,88
+744,368,2023-07-24,RAM,New,Issue,-1,57.02,88
+745,362,2023-07-24,Motherboard,New,Issue,-1,90.49,88
+746,372,2023-07-24,Storage,New,Issue,-1,57.02,88
+747,376,2023-07-24,Power supply,New,Receipt,1,60.61,
+748,376,2023-07-24,Power supply,New,Issue,-1,60.61,88
+749,377,2023-07-24,Case,New,Receipt,1,60.63,
+750,377,2023-07-24,Case,New,Issue,-1,60.63,88
+751,378,2023-07-30,Motherboard,New,Receipt,1,96.99,
+752,379,2023-07-30,Motherboard,New,Receipt,1,96.99,
+753,378,2023-07-30,Motherboard,New,Issue,-1,96.99,89
+754,380,2023-08-12,RAM,New,Receipt,1,45.87,
+755,380,2023-08-12,RAM,New,Issue,-1,45.87,90
+756,381,2023-08-12,Case,New,Receipt,1,45.87,
+757,382,2023-08-12,Case,New,Receipt,1,45.87,
+758,381,2023-08-12,Case,New,Issue,-1,45.87,90
+759,365,2023-08-12,CPU,New,Issue,-1,120.37,91
+760,162,2023-08-12,GPU,Recovered,Issue,-1,216.82,91
+761,383,2023-08-12,RAM,New,Receipt,1,83.01,
+762,383,2023-08-12,RAM,New,Issue,-1,83.01,91
+763,379,2023-08-12,Motherboard,New,Issue,-1,96.99,91
+764,384,2023-08-12,Storage,New,Receipt,1,83.01,
+765,384,2023-08-12,Storage,New,Issue,-1,83.01,91
+766,385,2023-08-12,Power supply,New,Receipt,1,83.01,
+767,385,2023-08-12,Power supply,New,Issue,-1,83.01,91
+768,382,2023-08-12,Case,New,Issue,-1,45.87,91
+769,386,2023-08-15,GPU,New,Receipt,1,80.18,
+770,387,2023-08-15,GPU,New,Receipt,1,80.18,
+771,386,2023-08-15,GPU,New,Issue,-1,80.18,92
+772,388,2023-08-15,CPU,New,Receipt,1,47.61,
+773,388,2023-08-15,CPU,New,Issue,-1,47.61,92
+774,389,2023-08-29,CPU,New,Receipt,1,112.84,
+775,389,2023-08-29,CPU,New,Issue,-1,112.84,93
+776,387,2023-08-29,GPU,New,Issue,-1,80.18,93
+777,390,2023-08-29,RAM,New,Receipt,1,53.44,
+778,390,2023-08-29,RAM,New,Issue,-1,53.44,93
+779,391,2023-08-29,Motherboard,New,Receipt,1,77.2,
+780,391,2023-08-29,Motherboard,New,Issue,-1,77.2,93
+781,392,2023-08-29,Storage,New,Receipt,1,53.44,
+782,392,2023-08-29,Storage,New,Issue,-1,53.44,93
+783,393,2023-08-29,Power supply,New,Receipt,1,53.44,
+784,394,2023-08-29,Power supply,New,Receipt,1,53.44,
+785,393,2023-08-29,Power supply,New,Issue,-1,53.44,93
+786,395,2023-08-29,Case,Recovered,Receipt,1,53.45,
+787,395,2023-08-29,Case,Recovered,Issue,-1,53.45,93
+788,396,2023-09-17,GPU,New,Receipt,1,57.39,
+789,396,2023-09-17,GPU,New,Issue,-1,57.39,94
+790,397,2023-09-17,CPU,New,Receipt,1,34.07,
+791,398,2023-09-17,CPU,New,Receipt,1,34.07,
+792,397,2023-09-17,CPU,New,Issue,-1,34.07,94
+793,399,2023-10-10,Storage,New,Receipt,1,100.66,
+794,399,2023-10-10,Storage,New,Issue,-1,100.66,95
+795,400,2023-10-10,Motherboard,New,Receipt,1,145.41,
+796,401,2023-10-10,Motherboard,New,Receipt,1,145.41,
+797,400,2023-10-10,Motherboard,New,Issue,-1,145.41,95
+798,402,2023-10-15,RAM,New,Receipt,1,89.81,
+799,402,2023-10-15,RAM,New,Issue,-1,89.81,96
+800,403,2023-11-14,RAM,New,Receipt,1,63.45,
+801,403,2023-11-14,RAM,New,Issue,-1,63.45,97
+802,398,2023-11-14,CPU,New,Issue,-1,34.07,97
+803,404,2023-11-23,CPU,New,Receipt,1,132.89,
+804,404,2023-11-23,CPU,New,Issue,-1,132.89,98
+805,405,2023-11-23,GPU,New,Receipt,1,223.82,
+806,405,2023-11-23,GPU,New,Issue,-1,223.82,98
+807,406,2023-11-23,RAM,New,Receipt,1,62.95,
+808,406,2023-11-23,RAM,New,Issue,-1,62.95,98
+809,370,2023-11-23,Motherboard,Recovered,Issue,-1,82.36,98
+810,407,2023-11-23,Storage,New,Receipt,1,62.95,
+811,407,2023-11-23,Storage,New,Issue,-1,62.95,98
+812,394,2023-11-23,Power supply,New,Issue,-1,53.44,98
+813,408,2023-11-23,Case,New,Receipt,1,62.96,
+814,408,2023-11-23,Case,New,Issue,-1,62.96,98
+815,409,2023-12-08,CPU,New,Receipt,1,131.69,
+816,409,2023-12-08,CPU,New,Issue,-1,131.69,99
+817,410,2023-12-08,GPU,New,Receipt,1,221.79,
+818,410,2023-12-08,GPU,New,Issue,-1,221.79,99
+819,411,2023-12-08,RAM,New,Receipt,1,62.38,
+820,412,2023-12-08,RAM,New,Receipt,1,62.38,
+821,411,2023-12-08,RAM,New,Issue,-1,62.38,99
+822,401,2023-12-08,Motherboard,New,Issue,-1,145.41,99
+823,413,2023-12-08,Storage,New,Receipt,1,62.38,
+824,413,2023-12-08,Storage,New,Issue,-1,62.38,99
+825,414,2023-12-08,Power supply,New,Receipt,1,62.38,
+826,414,2023-12-08,Power supply,New,Issue,-1,62.38,99
+827,415,2023-12-08,Case,Recovered,Receipt,1,62.38,
+828,415,2023-12-08,Case,Recovered,Issue,-1,62.38,99
+829,412,2023-12-10,RAM,New,Issue,-1,62.38,100
+830,416,2023-12-18,CPU,New,Receipt,1,147.85,
+831,416,2023-12-18,CPU,New,Issue,-1,147.85,101
+832,417,2023-12-18,GPU,New,Receipt,1,249.02,
+833,418,2023-12-18,GPU,New,Receipt,1,249.02,
+834,417,2023-12-18,GPU,New,Issue,-1,249.02,101
+835,419,2023-12-18,RAM,Recovered,Receipt,1,70.03,
+836,419,2023-12-18,RAM,Recovered,Issue,-1,70.03,101
+837,420,2023-12-18,Motherboard,New,Receipt,1,101.17,
+838,420,2023-12-18,Motherboard,New,Issue,-1,101.17,101
+839,421,2023-12-18,Storage,New,Receipt,1,70.03,
+840,421,2023-12-18,Storage,New,Issue,-1,70.03,101
+841,422,2023-12-18,Power supply,New,Receipt,1,70.03,
+842,422,2023-12-18,Power supply,New,Issue,-1,70.03,101
+843,423,2023-12-18,Case,New,Receipt,1,70.03,
+844,423,2023-12-18,Case,New,Issue,-1,70.03,101
+845,424,2023-12-20,CPU,New,Receipt,1,138.48,
+846,424,2023-12-20,CPU,New,Issue,-1,138.48,102
+847,418,2023-12-20,GPU,New,Issue,-1,249.02,102
+848,425,2023-12-20,RAM,New,Receipt,1,65.59,
+849,426,2023-12-20,RAM,New,Receipt,1,65.59,
+850,425,2023-12-20,RAM,New,Issue,-1,65.59,102
+851,427,2023-12-20,Motherboard,New,Receipt,1,94.75,
+852,427,2023-12-20,Motherboard,New,Issue,-1,94.75,102
+853,428,2023-12-20,Storage,New,Receipt,1,65.59,
+854,428,2023-12-20,Storage,New,Issue,-1,65.59,102
+855,429,2023-12-20,Power supply,Recovered,Receipt,1,65.59,
+856,429,2023-12-20,Power supply,Recovered,Issue,-1,65.59,102
+857,430,2023-12-20,Case,New,Receipt,1,65.59,
+858,430,2023-12-20,Case,New,Issue,-1,65.59,102
+859,431,2024-01-14,Case,New,Receipt,1,209.0,
+860,431,2024-01-14,Case,New,Issue,-1,209.0,103
+861,432,2024-01-22,GPU,New,Receipt,1,176.46,
+862,432,2024-01-22,GPU,New,Issue,-1,176.46,104
+863,433,2024-01-27,CPU,New,Receipt,1,143.65,
+864,433,2024-01-27,CPU,New,Issue,-1,143.65,105
+865,434,2024-01-27,GPU,New,Receipt,1,241.94,
+866,435,2024-01-27,GPU,New,Receipt,1,241.94,
+867,434,2024-01-27,GPU,New,Issue,-1,241.94,105
+868,436,2024-01-27,RAM,Recovered,Receipt,1,68.05,
+869,437,2024-01-27,RAM,Recovered,Receipt,1,68.05,
+870,436,2024-01-27,RAM,Recovered,Issue,-1,68.05,105
+871,438,2024-01-27,Motherboard,New,Receipt,1,98.29,
+872,438,2024-01-27,Motherboard,New,Issue,-1,98.29,105
+873,439,2024-01-27,Storage,New,Receipt,1,68.05,
+874,440,2024-01-27,Storage,New,Receipt,1,68.05,
+875,439,2024-01-27,Storage,New,Issue,-1,68.05,105
+876,441,2024-01-27,Power supply,New,Receipt,1,68.05,
+877,442,2024-01-27,Power supply,New,Receipt,1,68.05,
+878,441,2024-01-27,Power supply,New,Issue,-1,68.05,105
+879,443,2024-01-27,Case,New,Receipt,1,68.04,
+880,443,2024-01-27,Case,New,Issue,-1,68.04,105
+881,442,2024-02-08,Power supply,New,Issue,-1,68.05,106
+882,426,2024-02-08,RAM,New,Issue,-1,65.59,106
+883,444,2024-02-14,CPU,Recovered,Receipt,1,109.34,
+884,445,2024-02-14,CPU,Recovered,Receipt,1,109.34,
+885,444,2024-02-14,CPU,Recovered,Issue,-1,109.34,107
+886,435,2024-02-14,GPU,New,Issue,-1,241.94,107
+887,446,2024-02-14,RAM,New,Receipt,1,51.79,
+888,447,2024-02-14,RAM,New,Receipt,1,51.79,
+889,446,2024-02-14,RAM,New,Issue,-1,51.79,107
+890,448,2024-02-14,Motherboard,New,Receipt,1,74.81,
+891,448,2024-02-14,Motherboard,New,Issue,-1,74.81,107
+892,440,2024-02-14,Storage,New,Issue,-1,68.05,107
+893,449,2024-02-14,Power supply,New,Receipt,1,51.79,
+894,449,2024-02-14,Power supply,New,Issue,-1,51.79,107
+895,450,2024-02-14,Case,New,Receipt,1,51.79,
+896,451,2024-02-14,Case,New,Receipt,1,51.79,
+897,450,2024-02-14,Case,New,Issue,-1,51.79,107
+898,452,2024-02-28,CPU,New,Receipt,1,161.29,
+899,452,2024-02-28,CPU,New,Issue,-1,161.29,108
+900,453,2024-02-28,GPU,New,Receipt,1,271.65,
+901,453,2024-02-28,GPU,New,Issue,-1,271.65,108
+902,447,2024-02-28,RAM,New,Issue,-1,51.79,108
+903,454,2024-02-28,Motherboard,New,Receipt,1,110.36,
+904,455,2024-02-28,Motherboard,New,Receipt,1,110.36,
+905,454,2024-02-28,Motherboard,New,Issue,-1,110.36,108
+906,456,2024-02-28,Storage,New,Receipt,1,76.4,
+907,457,2024-02-28,Storage,New,Receipt,1,76.4,
+908,456,2024-02-28,Storage,New,Issue,-1,76.4,108
+909,458,2024-02-28,Power supply,New,Receipt,1,76.4,
+910,459,2024-02-28,Power supply,New,Receipt,1,76.4,
+911,458,2024-02-28,Power supply,New,Issue,-1,76.4,108
+912,451,2024-02-28,Case,New,Issue,-1,51.79,108
+913,459,2024-03-02,Power supply,New,Issue,-1,76.4,109
+914,460,2024-03-06,Case,New,Receipt,1,288.26,
+915,460,2024-03-06,Case,New,Issue,-1,288.26,110
+916,461,2024-03-19,Power supply,New,Receipt,1,100.85,
+917,461,2024-03-19,Power supply,New,Issue,-1,100.85,111
+918,462,2024-03-19,RAM,New,Receipt,1,100.84,
+919,463,2024-03-19,RAM,New,Receipt,1,100.84,
+920,462,2024-03-19,RAM,New,Issue,-1,100.84,111
+921,464,2024-03-25,Case,New,Receipt,1,21.74,
+922,464,2024-03-25,Case,New,Issue,-1,21.74,112
+923,465,2024-03-25,GPU,New,Receipt,1,77.29,
+924,465,2024-03-25,GPU,New,Issue,-1,77.29,112
+925,466,2024-04-03,CPU,New,Receipt,1,125.76,
+926,467,2024-04-03,CPU,New,Receipt,1,125.76,
+927,466,2024-04-03,CPU,New,Issue,-1,125.76,113
+928,468,2024-04-03,GPU,New,Receipt,1,211.81,
+929,468,2024-04-03,GPU,New,Issue,-1,211.81,113
+930,463,2024-04-03,RAM,New,Issue,-1,100.84,113
+931,455,2024-04-03,Motherboard,New,Issue,-1,110.36,113
+932,457,2024-04-03,Storage,New,Issue,-1,76.4,113
+933,469,2024-04-03,Power supply,New,Receipt,1,59.57,
+934,469,2024-04-03,Power supply,New,Issue,-1,59.57,113
+935,470,2024-04-03,Case,Recovered,Receipt,1,59.57,
+936,471,2024-04-03,Case,Recovered,Receipt,1,59.57,
+937,470,2024-04-03,Case,Recovered,Issue,-1,59.57,113
+938,472,2024-04-21,Motherboard,New,Receipt,1,55.26,
+939,472,2024-04-21,Motherboard,New,Issue,-1,55.26,114
+940,473,2024-04-21,Storage,New,Receipt,1,38.26,
+941,474,2024-04-21,Storage,New,Receipt,1,38.26,
+942,473,2024-04-21,Storage,New,Issue,-1,38.26,114
+943,475,2024-04-22,Power supply,New,Receipt,1,132.58,
+944,475,2024-04-22,Power supply,New,Issue,-1,132.58,115
+945,476,2024-04-22,Case,New,Receipt,1,132.58,
+946,476,2024-04-22,Case,New,Issue,-1,132.58,115
+947,477,2024-04-24,GPU,New,Receipt,1,195.73,
+948,477,2024-04-24,GPU,New,Issue,-1,195.73,116
+949,478,2024-05-04,Motherboard,New,Receipt,1,67.03,
+950,479,2024-05-04,Motherboard,New,Receipt,1,67.03,
+951,478,2024-05-04,Motherboard,New,Issue,-1,67.03,117
+952,480,2024-05-04,Power supply,New,Receipt,1,46.4,
+953,480,2024-05-04,Power supply,New,Issue,-1,46.4,117
+954,467,2024-05-04,CPU,New,Issue,-1,125.76,118
+955,481,2024-05-04,GPU,New,Receipt,1,134.24,
+956,482,2024-05-04,GPU,New,Receipt,1,134.24,
+957,481,2024-05-04,GPU,New,Issue,-1,134.24,118
+958,483,2024-05-04,RAM,New,Receipt,1,37.76,
+959,483,2024-05-04,RAM,New,Issue,-1,37.76,118
+960,479,2024-05-04,Motherboard,New,Issue,-1,67.03,118
+961,208,2024-05-04,Storage,Recovered,Issue,-1,51.18,118
+962,484,2024-05-04,Power supply,New,Receipt,1,37.76,
+963,484,2024-05-04,Power supply,New,Issue,-1,37.76,118
+964,485,2024-05-04,Case,New,Receipt,1,37.75,
+965,485,2024-05-04,Case,New,Issue,-1,37.75,118
+966,486,2024-05-06,CPU,New,Receipt,1,98.18,
+967,487,2024-05-06,CPU,New,Receipt,1,98.18,
+968,486,2024-05-06,CPU,New,Issue,-1,98.18,119
+969,482,2024-05-06,GPU,New,Issue,-1,134.24,119
+970,488,2024-05-06,RAM,New,Receipt,1,46.51,
+971,489,2024-05-06,RAM,New,Receipt,1,46.51,
+972,488,2024-05-06,RAM,New,Issue,-1,46.51,119
+973,490,2024-05-06,Motherboard,New,Receipt,1,67.18,
+974,491,2024-05-06,Motherboard,New,Receipt,1,67.18,
+975,490,2024-05-06,Motherboard,New,Issue,-1,67.18,119
+976,474,2024-05-06,Storage,New,Issue,-1,38.26,119
+977,492,2024-05-06,Power supply,New,Receipt,1,46.51,
+978,493,2024-05-06,Power supply,New,Receipt,1,46.51,
+979,492,2024-05-06,Power supply,New,Issue,-1,46.51,119
+980,494,2024-05-06,Case,New,Receipt,1,46.5,
+981,494,2024-05-06,Case,New,Issue,-1,46.5,119
+982,495,2024-05-22,Storage,New,Receipt,1,97.36,
+983,496,2024-05-22,Storage,New,Receipt,1,97.36,
+984,495,2024-05-22,Storage,New,Issue,-1,97.36,120
+985,489,2024-05-22,RAM,New,Issue,-1,46.51,120
+986,487,2024-06-08,CPU,New,Issue,-1,98.18,121
+987,497,2024-06-08,GPU,New,Receipt,1,225.09,
+988,498,2024-06-08,GPU,New,Receipt,1,225.09,
+989,497,2024-06-08,GPU,New,Issue,-1,225.09,121
+990,499,2024-06-08,RAM,New,Receipt,1,63.31,
+991,499,2024-06-08,RAM,New,Issue,-1,63.31,121
+992,491,2024-06-08,Motherboard,New,Issue,-1,67.18,121
+993,496,2024-06-08,Storage,New,Issue,-1,97.36,121
+994,500,2024-06-08,Power supply,Recovered,Receipt,1,63.31,
+995,500,2024-06-08,Power supply,Recovered,Issue,-1,63.31,121
+996,501,2024-06-08,Case,New,Receipt,1,63.29,
+997,501,2024-06-08,Case,New,Issue,-1,63.29,121
+998,498,2024-06-08,GPU,New,Issue,-1,225.09,122
+999,502,2024-06-16,CPU,New,Receipt,1,159.07,
+1000,503,2024-06-16,CPU,New,Receipt,1,159.07,
+1001,502,2024-06-16,CPU,New,Issue,-1,159.07,123
+1002,504,2024-06-16,GPU,New,Receipt,1,267.91,
+1003,504,2024-06-16,GPU,New,Issue,-1,267.91,123
+1004,505,2024-06-16,RAM,New,Receipt,1,75.35,
+1005,506,2024-06-16,RAM,New,Receipt,1,75.35,
+1006,505,2024-06-16,RAM,New,Issue,-1,75.35,123
+1007,507,2024-06-16,Motherboard,New,Receipt,1,108.84,
+1008,507,2024-06-16,Motherboard,New,Issue,-1,108.84,123
+1009,508,2024-06-16,Storage,New,Receipt,1,75.35,
+1010,509,2024-06-16,Storage,New,Receipt,1,75.35,
+1011,508,2024-06-16,Storage,New,Issue,-1,75.35,123
+1012,510,2024-06-16,Power supply,Recovered,Receipt,1,75.35,
+1013,510,2024-06-16,Power supply,Recovered,Issue,-1,75.35,123
+1014,511,2024-06-16,Case,New,Receipt,1,75.34,
+1015,512,2024-06-16,Case,New,Receipt,1,75.34,
+1016,511,2024-06-16,Case,New,Issue,-1,75.34,123
+1017,503,2024-06-21,CPU,New,Issue,-1,159.07,124
+1018,513,2024-06-21,GPU,Recovered,Receipt,1,233.61,
+1019,513,2024-06-21,GPU,Recovered,Issue,-1,233.61,124
+1020,506,2024-06-21,RAM,New,Issue,-1,75.35,124
+1021,514,2024-06-21,Motherboard,New,Receipt,1,94.9,
+1022,514,2024-06-21,Motherboard,New,Issue,-1,94.9,124
+1023,509,2024-06-21,Storage,New,Issue,-1,75.35,124
+1024,493,2024-06-21,Power supply,New,Issue,-1,46.51,124
+1025,512,2024-06-21,Case,New,Issue,-1,75.34,124
+1026,515,2024-06-21,CPU,New,Receipt,1,138.31,
+1027,515,2024-06-21,CPU,New,Issue,-1,138.31,125
+1028,516,2024-06-21,GPU,New,Receipt,1,232.95,
+1029,517,2024-06-21,GPU,New,Receipt,1,232.95,
+1030,516,2024-06-21,GPU,New,Issue,-1,232.95,125
+1031,518,2024-06-21,RAM,New,Receipt,1,65.51,
+1032,519,2024-06-21,RAM,New,Receipt,1,65.51,
+1033,518,2024-06-21,RAM,New,Issue,-1,65.51,125
+1034,520,2024-06-21,Motherboard,New,Receipt,1,94.63,
+1035,520,2024-06-21,Motherboard,New,Issue,-1,94.63,125
+1036,521,2024-06-21,Storage,New,Receipt,1,65.51,
+1037,521,2024-06-21,Storage,New,Issue,-1,65.51,125
+1038,522,2024-06-21,Power supply,Recovered,Receipt,1,65.51,
+1039,522,2024-06-21,Power supply,Recovered,Issue,-1,65.51,125
+1040,523,2024-06-21,Case,New,Receipt,1,65.52,
+1041,524,2024-06-21,Case,New,Receipt,1,65.52,
+1042,523,2024-06-21,Case,New,Issue,-1,65.52,125
+1043,525,2024-07-07,CPU,New,Receipt,1,117.34,
+1044,526,2024-07-07,CPU,New,Receipt,1,117.34,
+1045,525,2024-07-07,CPU,New,Issue,-1,117.34,126
+1046,517,2024-07-07,GPU,New,Issue,-1,232.95,126
+1047,519,2024-07-07,RAM,New,Issue,-1,65.51,126
+1048,527,2024-07-07,Motherboard,Recovered,Receipt,1,80.28,
+1049,527,2024-07-07,Motherboard,Recovered,Issue,-1,80.28,126
+1050,528,2024-07-07,Storage,New,Receipt,1,55.58,
+1051,528,2024-07-07,Storage,New,Issue,-1,55.58,126
+1052,529,2024-07-07,Power supply,New,Receipt,1,55.58,
+1053,529,2024-07-07,Power supply,New,Issue,-1,55.58,126
+1054,524,2024-07-07,Case,New,Issue,-1,65.52,126
+1055,530,2024-07-18,Motherboard,New,Receipt,1,50.13,
+1056,530,2024-07-18,Motherboard,New,Issue,-1,50.13,127
+1057,531,2024-07-18,GPU,New,Receipt,1,123.39,
+1058,532,2024-07-18,GPU,New,Receipt,1,123.39,
+1059,531,2024-07-18,GPU,New,Issue,-1,123.39,127
+1060,533,2024-07-22,Motherboard,New,Receipt,1,78.53,
+1061,533,2024-07-22,Motherboard,New,Issue,-1,78.53,128
+1062,526,2024-08-02,CPU,New,Issue,-1,117.34,129
+1063,534,2024-08-03,Case,New,Receipt,1,123.99,
+1064,534,2024-08-03,Case,New,Issue,-1,123.99,130
+1065,535,2024-08-03,Storage,New,Receipt,1,123.98,
+1066,535,2024-08-03,Storage,New,Issue,-1,123.98,130
+1067,536,2024-08-11,CPU,New,Receipt,1,112.0,
+1068,536,2024-08-11,CPU,New,Issue,-1,112.0,131
+1069,532,2024-08-11,GPU,New,Issue,-1,123.39,131
+1070,537,2024-08-11,RAM,New,Receipt,1,53.05,
+1071,538,2024-08-11,RAM,New,Receipt,1,53.05,
+1072,537,2024-08-11,RAM,New,Issue,-1,53.05,131
+1073,539,2024-08-11,Motherboard,New,Receipt,1,76.63,
+1074,539,2024-08-11,Motherboard,New,Issue,-1,76.63,131
+1075,540,2024-08-11,Storage,New,Receipt,1,53.05,
+1076,540,2024-08-11,Storage,New,Issue,-1,53.05,131
+1077,541,2024-08-11,Power supply,New,Receipt,1,53.05,
+1078,541,2024-08-11,Power supply,New,Issue,-1,53.05,131
+1079,471,2024-08-11,Case,Recovered,Issue,-1,59.57,131
+1080,542,2024-08-28,CPU,New,Receipt,1,119.26,
+1081,543,2024-08-28,CPU,New,Receipt,1,119.26,
+1082,542,2024-08-28,CPU,New,Issue,-1,119.26,132
+1083,544,2024-08-28,GPU,New,Receipt,1,200.86,
+1084,545,2024-08-28,GPU,New,Receipt,1,200.86,
+1085,544,2024-08-28,GPU,New,Issue,-1,200.86,132
+1086,538,2024-08-28,RAM,New,Issue,-1,53.05,132
+1087,546,2024-08-28,Motherboard,New,Receipt,1,81.6,
+1088,546,2024-08-28,Motherboard,New,Issue,-1,81.6,132
+1089,547,2024-08-28,Storage,New,Receipt,1,56.49,
+1090,547,2024-08-28,Storage,New,Issue,-1,56.49,132
+1091,548,2024-08-28,Power supply,New,Receipt,1,56.49,
+1092,548,2024-08-28,Power supply,New,Issue,-1,56.49,132
+1093,549,2024-08-28,Case,New,Receipt,1,56.48,
+1094,550,2024-08-28,Case,New,Receipt,1,56.48,
+1095,549,2024-08-28,Case,New,Issue,-1,56.48,132
+1096,543,2024-08-30,CPU,New,Issue,-1,119.26,133
+1097,545,2024-08-30,GPU,New,Issue,-1,200.86,133
+1098,437,2024-08-30,RAM,Recovered,Issue,-1,68.05,133
+1099,551,2024-08-30,Motherboard,New,Receipt,1,70.78,
+1100,552,2024-08-30,Motherboard,New,Receipt,1,70.78,
+1101,551,2024-08-30,Motherboard,New,Issue,-1,70.78,133
+1102,553,2024-08-30,Storage,New,Receipt,1,49.0,
+1103,553,2024-08-30,Storage,New,Issue,-1,49.0,133
+1104,554,2024-08-30,Power supply,New,Receipt,1,49.0,
+1105,554,2024-08-30,Power supply,New,Issue,-1,49.0,133
+1106,550,2024-08-30,Case,New,Issue,-1,56.48,133
+1107,555,2024-09-04,RAM,New,Receipt,1,84.08,
+1108,556,2024-09-04,RAM,New,Receipt,1,84.08,
+1109,555,2024-09-04,RAM,New,Issue,-1,84.08,134
+1110,557,2024-09-04,Storage,New,Receipt,1,84.08,
+1111,558,2024-09-04,Storage,New,Receipt,1,84.08,
+1112,557,2024-09-04,Storage,New,Issue,-1,84.08,134
+1113,559,2024-09-07,CPU,New,Receipt,1,153.73,
+1114,559,2024-09-07,CPU,New,Issue,-1,153.73,135
+1115,560,2024-09-07,GPU,New,Receipt,1,258.93,
+1116,560,2024-09-07,GPU,New,Issue,-1,258.93,135
+1117,561,2024-09-07,RAM,Recovered,Receipt,1,72.82,
+1118,561,2024-09-07,RAM,Recovered,Issue,-1,72.82,135
+1119,552,2024-09-07,Motherboard,New,Issue,-1,70.78,135
+1120,558,2024-09-07,Storage,New,Issue,-1,84.08,135
+1121,562,2024-09-07,Power supply,New,Receipt,1,72.82,
+1122,563,2024-09-07,Power supply,New,Receipt,1,72.82,
+1123,562,2024-09-07,Power supply,New,Issue,-1,72.82,135
+1124,564,2024-09-07,Case,New,Receipt,1,72.82,
+1125,564,2024-09-07,Case,New,Issue,-1,72.82,135
+1126,565,2024-09-24,CPU,New,Receipt,1,128.62,
+1127,565,2024-09-24,CPU,New,Issue,-1,128.62,136
+1128,566,2024-09-24,GPU,New,Receipt,1,216.62,
+1129,566,2024-09-24,GPU,New,Issue,-1,216.62,136
+1130,556,2024-09-24,RAM,New,Issue,-1,84.08,136
+1131,567,2024-09-24,Motherboard,New,Receipt,1,88.01,
+1132,568,2024-09-24,Motherboard,New,Receipt,1,88.01,
+1133,567,2024-09-24,Motherboard,New,Issue,-1,88.01,136
+1134,569,2024-09-24,Storage,New,Receipt,1,60.92,
+1135,569,2024-09-24,Storage,New,Issue,-1,60.92,136
+1136,563,2024-09-24,Power supply,New,Issue,-1,72.82,136
+1137,570,2024-09-24,Case,New,Receipt,1,60.92,
+1138,570,2024-09-24,Case,New,Issue,-1,60.92,136
+1139,571,2024-10-06,GPU,New,Receipt,1,142.61,
+1140,571,2024-10-06,GPU,New,Issue,-1,142.61,137
+1141,572,2024-10-15,Storage,New,Receipt,1,115.34,
+1142,573,2024-10-15,Storage,New,Receipt,1,115.34,
+1143,572,2024-10-15,Storage,New,Issue,-1,115.34,138
+1144,574,2024-10-15,RAM,New,Receipt,1,115.34,
+1145,574,2024-10-15,RAM,New,Issue,-1,115.34,138
+1146,575,2024-10-30,CPU,New,Receipt,1,150.52,
+1147,576,2024-10-30,CPU,New,Receipt,1,150.52,
+1148,575,2024-10-30,CPU,New,Issue,-1,150.52,139
+1149,577,2024-10-30,GPU,New,Receipt,1,253.5,
+1150,578,2024-10-30,GPU,New,Receipt,1,253.5,
+1151,577,2024-10-30,GPU,New,Issue,-1,253.5,139
+1152,579,2024-10-30,RAM,New,Receipt,1,71.29,
+1153,580,2024-10-30,RAM,New,Receipt,1,71.29,
+1154,579,2024-10-30,RAM,New,Issue,-1,71.29,139
+1155,568,2024-10-30,Motherboard,New,Issue,-1,88.01,139
+1156,573,2024-10-30,Storage,New,Issue,-1,115.34,139
+1157,581,2024-10-30,Power supply,New,Receipt,1,71.29,
+1158,581,2024-10-30,Power supply,New,Issue,-1,71.29,139
+1159,582,2024-10-30,Case,New,Receipt,1,71.3,
+1160,582,2024-10-30,Case,New,Issue,-1,71.3,139
+1161,580,2024-11-11,RAM,New,Issue,-1,71.29,140
+1162,576,2024-11-14,CPU,New,Issue,-1,150.52,141
+1163,578,2024-11-14,GPU,New,Issue,-1,253.5,141
+1164,583,2024-11-14,RAM,New,Receipt,1,51.16,
+1165,583,2024-11-14,RAM,New,Issue,-1,51.16,141
+1166,584,2024-11-14,Motherboard,New,Receipt,1,73.89,
+1167,584,2024-11-14,Motherboard,New,Issue,-1,73.89,141
+1168,585,2024-11-14,Storage,New,Receipt,1,51.16,
+1169,585,2024-11-14,Storage,New,Issue,-1,51.16,141
+1170,586,2024-11-14,Power supply,New,Receipt,1,51.16,
+1171,586,2024-11-14,Power supply,New,Issue,-1,51.16,141
+1172,587,2024-11-14,Case,New,Receipt,1,51.16,
+1173,587,2024-11-14,Case,New,Issue,-1,51.16,141
+1174,588,2024-11-21,CPU,New,Receipt,1,140.13,
+1175,588,2024-11-21,CPU,New,Issue,-1,140.13,142
+1176,589,2024-11-21,GPU,New,Receipt,1,236.01,
+1177,590,2024-11-21,GPU,New,Receipt,1,236.01,
+1178,589,2024-11-21,GPU,New,Issue,-1,236.01,142
+1179,591,2024-11-21,RAM,New,Receipt,1,66.38,
+1180,591,2024-11-21,RAM,New,Issue,-1,66.38,142
+1181,592,2024-11-21,Motherboard,New,Receipt,1,95.88,
+1182,592,2024-11-21,Motherboard,New,Issue,-1,95.88,142
+1183,593,2024-11-21,Storage,Recovered,Receipt,1,66.38,
+1184,593,2024-11-21,Storage,Recovered,Issue,-1,66.38,142
+1185,594,2024-11-21,Power supply,New,Receipt,1,66.38,
+1186,594,2024-11-21,Power supply,New,Issue,-1,66.38,142
+1187,595,2024-11-21,Case,New,Receipt,1,66.37,
+1188,595,2024-11-21,Case,New,Issue,-1,66.37,142
+1189,596,2024-11-25,Storage,New,Receipt,1,62.88,
+1190,596,2024-11-25,Storage,New,Issue,-1,62.88,143
+1191,597,2024-11-29,Power supply,New,Receipt,1,106.75,
+1192,597,2024-11-29,Power supply,New,Issue,-1,106.75,144
+1193,598,2024-12-04,CPU,New,Receipt,1,149.48,
+1194,598,2024-12-04,CPU,New,Issue,-1,149.48,145
+1195,590,2024-12-04,GPU,New,Issue,-1,236.01,145
+1196,599,2024-12-04,RAM,New,Receipt,1,70.81,
+1197,599,2024-12-04,RAM,New,Issue,-1,70.81,145
+1198,600,2024-12-04,Motherboard,New,Receipt,1,102.27,
+1199,601,2024-12-04,Motherboard,New,Receipt,1,102.27,
+1200,600,2024-12-04,Motherboard,New,Issue,-1,102.27,145
+1201,602,2024-12-04,Storage,Recovered,Receipt,1,70.81,
+1202,602,2024-12-04,Storage,Recovered,Issue,-1,70.81,145
+1203,603,2024-12-04,Power supply,New,Receipt,1,70.81,
+1204,603,2024-12-04,Power supply,New,Issue,-1,70.81,145
+1205,604,2024-12-04,Case,New,Receipt,1,70.79,
+1206,605,2024-12-04,Case,New,Receipt,1,70.79,
+1207,604,2024-12-04,Case,New,Issue,-1,70.79,145
+1208,601,2025-01-17,Motherboard,New,Issue,-1,102.27,146
+1209,606,2025-01-21,Motherboard,New,Receipt,1,222.99,
+1210,606,2025-01-21,Motherboard,New,Issue,-1,222.99,147
+1211,605,2025-02-06,Case,New,Issue,-1,70.79,148
+1212,607,2025-02-06,Power supply,New,Receipt,1,52.43,
+1213,607,2025-02-06,Power supply,New,Issue,-1,52.43,148
+1214,608,2025-02-16,Storage,New,Receipt,1,94.08,
+1215,608,2025-02-16,Storage,New,Issue,-1,94.08,149
+1216,609,2025-03-14,CPU,New,Receipt,1,126.46,
+1217,609,2025-03-14,CPU,New,Issue,-1,126.46,150
+1218,610,2025-03-14,GPU,New,Receipt,1,212.98,
+1219,610,2025-03-14,GPU,New,Issue,-1,212.98,150
+1220,611,2025-03-14,RAM,New,Receipt,1,59.9,
+1221,611,2025-03-14,RAM,New,Issue,-1,59.9,150
+1222,612,2025-03-14,Motherboard,New,Receipt,1,86.53,
+1223,612,2025-03-14,Motherboard,New,Issue,-1,86.53,150
+1224,613,2025-03-14,Storage,Recovered,Receipt,1,59.9,
+1225,613,2025-03-14,Storage,Recovered,Issue,-1,59.9,150
+1226,614,2025-03-14,Power supply,New,Receipt,1,59.9,
+1227,614,2025-03-14,Power supply,New,Issue,-1,59.9,150
+1228,615,2025-03-14,Case,New,Receipt,1,59.91,
+1229,615,2025-03-14,Case,New,Issue,-1,59.91,150
+1230,616,2025-03-22,CPU,New,Receipt,1,123.4,
+1231,617,2025-03-22,CPU,New,Receipt,1,123.4,
+1232,616,2025-03-22,CPU,New,Issue,-1,123.4,151
+1233,618,2025-03-22,GPU,New,Receipt,1,207.83,
+1234,619,2025-03-22,GPU,New,Receipt,1,207.83,
+1235,618,2025-03-22,GPU,New,Issue,-1,207.83,151
+1236,620,2025-03-22,RAM,Recovered,Receipt,1,58.46,
+1237,620,2025-03-22,RAM,Recovered,Issue,-1,58.46,151
+1238,621,2025-03-22,Motherboard,New,Receipt,1,84.43,
+1239,621,2025-03-22,Motherboard,New,Issue,-1,84.43,151
+1240,622,2025-03-22,Storage,New,Receipt,1,58.46,
+1241,623,2025-03-22,Storage,New,Receipt,1,58.46,
+1242,622,2025-03-22,Storage,New,Issue,-1,58.46,151
+1243,624,2025-03-22,Power supply,New,Receipt,1,58.46,
+1244,625,2025-03-22,Power supply,New,Receipt,1,58.46,
+1245,624,2025-03-22,Power supply,New,Issue,-1,58.46,151
+1246,626,2025-03-22,Case,New,Receipt,1,58.44,
+1247,627,2025-03-22,Case,New,Receipt,1,58.44,
+1248,626,2025-03-22,Case,New,Issue,-1,58.44,151
+1249,617,2025-03-24,CPU,New,Issue,-1,123.4,152
+1250,619,2025-03-24,GPU,New,Issue,-1,207.83,152
+1251,628,2025-03-24,RAM,New,Receipt,1,61.31,
+1252,629,2025-03-24,RAM,New,Receipt,1,61.31,
+1253,628,2025-03-24,RAM,New,Issue,-1,61.31,152
+1254,630,2025-03-24,Motherboard,New,Receipt,1,88.55,
+1255,631,2025-03-24,Motherboard,New,Receipt,1,88.55,
+1256,630,2025-03-24,Motherboard,New,Issue,-1,88.55,152
+1257,623,2025-03-24,Storage,New,Issue,-1,58.46,152
+1258,625,2025-03-24,Power supply,New,Issue,-1,58.46,152
+1259,627,2025-03-24,Case,New,Issue,-1,58.44,152
+1260,629,2025-05-03,RAM,New,Issue,-1,61.31,153
+1261,632,2025-05-03,CPU,New,Receipt,1,49.02,
+1262,632,2025-05-03,CPU,New,Issue,-1,49.02,153
+1263,633,2025-05-09,Case,New,Receipt,1,63.95,
+1264,633,2025-05-09,Case,New,Issue,-1,63.95,154
+1265,634,2025-05-09,RAM,New,Receipt,1,63.94,
+1266,635,2025-05-09,RAM,New,Receipt,1,63.94,
+1267,634,2025-05-09,RAM,New,Issue,-1,63.94,154
+1268,636,2025-05-16,CPU,New,Receipt,1,118.95,
+1269,636,2025-05-16,CPU,New,Issue,-1,118.95,155
+1270,637,2025-05-16,GPU,New,Receipt,1,200.33,
+1271,638,2025-05-16,GPU,New,Receipt,1,200.33,
+1272,637,2025-05-16,GPU,New,Issue,-1,200.33,155
+1273,635,2025-05-16,RAM,New,Issue,-1,63.94,155
+1274,631,2025-05-16,Motherboard,New,Issue,-1,88.55,155
+1275,639,2025-05-16,Storage,New,Receipt,1,56.34,
+1276,639,2025-05-16,Storage,New,Issue,-1,56.34,155
+1277,640,2025-05-16,Power supply,New,Receipt,1,56.34,
+1278,641,2025-05-16,Power supply,New,Receipt,1,56.34,
+1279,640,2025-05-16,Power supply,New,Issue,-1,56.34,155
+1280,642,2025-05-16,Case,New,Receipt,1,56.33,
+1281,642,2025-05-16,Case,New,Issue,-1,56.33,155
+1282,643,2025-05-20,CPU,New,Receipt,1,126.96,
+1283,643,2025-05-20,CPU,New,Issue,-1,126.96,156
+1284,638,2025-05-20,GPU,New,Issue,-1,200.33,156
+1285,644,2025-05-20,RAM,New,Receipt,1,60.14,
+1286,644,2025-05-20,RAM,New,Issue,-1,60.14,156
+1287,645,2025-05-20,Motherboard,New,Receipt,1,86.87,
+1288,645,2025-05-20,Motherboard,New,Issue,-1,86.87,156
+1289,646,2025-05-20,Storage,New,Receipt,1,60.14,
+1290,647,2025-05-20,Storage,New,Receipt,1,60.14,
+1291,646,2025-05-20,Storage,New,Issue,-1,60.14,156
+1292,641,2025-05-20,Power supply,New,Issue,-1,56.34,156
+1293,648,2025-05-20,Case,New,Receipt,1,60.15,
+1294,648,2025-05-20,Case,New,Issue,-1,60.15,156
+1295,649,2025-05-25,CPU,New,Receipt,1,147.66,
+1296,650,2025-05-25,CPU,New,Receipt,1,147.66,
+1297,649,2025-05-25,CPU,New,Issue,-1,147.66,157
+1298,651,2025-05-25,GPU,New,Receipt,1,248.7,
+1299,651,2025-05-25,GPU,New,Issue,-1,248.7,157
+1300,652,2025-05-25,RAM,New,Receipt,1,69.94,
+1301,653,2025-05-25,RAM,New,Receipt,1,69.94,
+1302,652,2025-05-25,RAM,New,Issue,-1,69.94,157
+1303,654,2025-05-25,Motherboard,New,Receipt,1,101.04,
+1304,655,2025-05-25,Motherboard,New,Receipt,1,101.04,
+1305,654,2025-05-25,Motherboard,New,Issue,-1,101.04,157
+1306,656,2025-05-25,Storage,Recovered,Receipt,1,69.94,
+1307,657,2025-05-25,Storage,Recovered,Receipt,1,69.94,
+1308,656,2025-05-25,Storage,Recovered,Issue,-1,69.94,157
+1309,658,2025-05-25,Power supply,New,Receipt,1,69.94,
+1310,658,2025-05-25,Power supply,New,Issue,-1,69.94,157
+1311,659,2025-05-25,Case,New,Receipt,1,69.96,
+1312,660,2025-05-25,Case,New,Receipt,1,69.96,
+1313,659,2025-05-25,Case,New,Issue,-1,69.96,157
+1314,655,2025-05-28,Motherboard,New,Issue,-1,101.04,158
+1315,650,2025-06-07,CPU,New,Issue,-1,147.66,159
+1316,661,2025-06-07,GPU,New,Receipt,1,209.02,
+1317,662,2025-06-07,GPU,New,Receipt,1,209.02,
+1318,661,2025-06-07,GPU,New,Issue,-1,209.02,159
+1319,653,2025-06-07,RAM,New,Issue,-1,69.94,159
+1320,663,2025-06-07,Motherboard,Recovered,Receipt,1,84.92,
+1321,663,2025-06-07,Motherboard,Recovered,Issue,-1,84.92,159
+1322,647,2025-06-07,Storage,New,Issue,-1,60.14,159
+1323,664,2025-06-07,Power supply,New,Receipt,1,58.79,
+1324,664,2025-06-07,Power supply,New,Issue,-1,58.79,159
+1325,660,2025-06-07,Case,New,Issue,-1,69.96,159
+1326,665,2025-06-20,CPU,New,Receipt,1,146.38,
+1327,666,2025-06-20,CPU,New,Receipt,1,146.38,
+1328,665,2025-06-20,CPU,New,Issue,-1,146.38,160
+1329,662,2025-06-20,GPU,New,Issue,-1,209.02,160
+1330,667,2025-06-20,RAM,New,Receipt,1,69.34,
+1331,667,2025-06-20,RAM,New,Issue,-1,69.34,160
+1332,668,2025-06-20,Motherboard,New,Receipt,1,100.15,
+1333,668,2025-06-20,Motherboard,New,Issue,-1,100.15,160
+1334,669,2025-06-20,Storage,New,Receipt,1,69.34,
+1335,669,2025-06-20,Storage,New,Issue,-1,69.34,160
+1336,670,2025-06-20,Power supply,New,Receipt,1,69.34,
+1337,670,2025-06-20,Power supply,New,Issue,-1,69.34,160
+1338,671,2025-06-20,Case,New,Receipt,1,69.33,
+1339,671,2025-06-20,Case,New,Issue,-1,69.33,160
+1340,672,2025-08-06,Motherboard,New,Receipt,1,83.7,
+1341,673,2025-08-06,Motherboard,New,Receipt,1,83.7,
+1342,672,2025-08-06,Motherboard,New,Issue,-1,83.7,161
+1343,445,2025-08-10,CPU,Recovered,Issue,-1,109.34,162
+1344,674,2025-08-10,GPU,New,Receipt,1,229.66,
+1345,674,2025-08-10,GPU,New,Issue,-1,229.66,162
+1346,675,2025-08-10,RAM,New,Receipt,1,64.59,
+1347,675,2025-08-10,RAM,New,Issue,-1,64.59,162
+1348,673,2025-08-10,Motherboard,New,Issue,-1,83.7,162
+1349,676,2025-08-10,Storage,New,Receipt,1,64.59,
+1350,676,2025-08-10,Storage,New,Issue,-1,64.59,162
+1351,677,2025-08-10,Power supply,New,Receipt,1,64.59,
+1352,677,2025-08-10,Power supply,New,Issue,-1,64.59,162
+1353,678,2025-08-10,Case,New,Receipt,1,64.6,
+1354,678,2025-08-10,Case,New,Issue,-1,64.6,162
+1355,666,2025-08-12,CPU,New,Issue,-1,146.38,163
+1356,679,2025-08-12,GPU,New,Receipt,1,292.6,
+1357,680,2025-08-12,GPU,New,Receipt,1,292.6,
+1358,679,2025-08-12,GPU,New,Issue,-1,292.6,163
+1359,681,2025-08-12,RAM,New,Receipt,1,82.3,
+1360,681,2025-08-12,RAM,New,Issue,-1,82.3,163
+1361,682,2025-08-12,Motherboard,New,Receipt,1,118.87,
+1362,683,2025-08-12,Motherboard,New,Receipt,1,118.87,
+1363,682,2025-08-12,Motherboard,New,Issue,-1,118.87,163
+1364,684,2025-08-12,Storage,New,Receipt,1,82.3,
+1365,684,2025-08-12,Storage,New,Issue,-1,82.3,163
+1366,685,2025-08-12,Power supply,New,Receipt,1,82.3,
+1367,686,2025-08-12,Power supply,New,Receipt,1,82.3,
+1368,685,2025-08-12,Power supply,New,Issue,-1,82.3,163
+1369,687,2025-08-12,Case,New,Receipt,1,82.29,
+1370,687,2025-08-12,Case,New,Issue,-1,82.29,163
+1371,680,2025-08-13,GPU,New,Issue,-1,292.6,164
+1372,688,2025-08-13,Storage,New,Receipt,1,21.88,
+1373,689,2025-08-13,Storage,New,Receipt,1,21.88,
+1374,688,2025-08-13,Storage,New,Issue,-1,21.88,164
+1375,690,2025-08-29,RAM,New,Receipt,1,120.91,
+1376,690,2025-08-29,RAM,New,Issue,-1,120.91,165
+1377,691,2025-09-11,CPU,New,Receipt,1,147.93,
+1378,692,2025-09-11,CPU,New,Receipt,1,147.93,
+1379,691,2025-09-11,CPU,New,Issue,-1,147.93,166
+1380,693,2025-09-11,GPU,New,Receipt,1,249.15,
+1381,693,2025-09-11,GPU,New,Issue,-1,249.15,166
+1382,694,2025-09-11,RAM,New,Receipt,1,70.08,
+1383,694,2025-09-11,RAM,New,Issue,-1,70.08,166
+1384,683,2025-09-11,Motherboard,New,Issue,-1,118.87,166
+1385,689,2025-09-11,Storage,New,Issue,-1,21.88,166
+1386,686,2025-09-11,Power supply,New,Issue,-1,82.3,166
+1387,695,2025-09-11,Case,New,Receipt,1,70.06,
+1388,695,2025-09-11,Case,New,Issue,-1,70.06,166
+1389,692,2025-10-09,CPU,New,Issue,-1,147.93,167
+1390,696,2025-10-09,GPU,New,Receipt,1,117.04,
+1391,696,2025-10-09,GPU,New,Issue,-1,117.04,167
+1392,697,2025-10-09,RAM,New,Receipt,1,32.92,
+1393,697,2025-10-09,RAM,New,Issue,-1,32.92,167
+1394,698,2025-10-09,Motherboard,New,Receipt,1,47.55,
+1395,698,2025-10-09,Motherboard,New,Issue,-1,47.55,167
+1396,699,2025-10-09,Storage,New,Receipt,1,32.92,
+1397,699,2025-10-09,Storage,New,Issue,-1,32.92,167
+1398,700,2025-10-09,Power supply,New,Receipt,1,32.92,
+1399,701,2025-10-09,Power supply,New,Receipt,1,32.92,
+1400,700,2025-10-09,Power supply,New,Issue,-1,32.92,167
+1401,702,2025-10-09,Case,Recovered,Receipt,1,32.9,
+1402,702,2025-10-09,Case,Recovered,Issue,-1,32.9,167
+1403,703,2025-10-28,Motherboard,New,Receipt,1,196.66,
+1404,704,2025-10-28,Motherboard,New,Receipt,1,196.66,
+1405,703,2025-10-28,Motherboard,New,Issue,-1,196.66,168
+1406,704,2025-11-17,Motherboard,New,Issue,-1,196.66,169
+1407,705,2025-11-17,GPU,New,Receipt,1,55.6,
+1408,706,2025-11-17,GPU,New,Receipt,1,55.6,
+1409,705,2025-11-17,GPU,New,Issue,-1,55.6,169
+1410,707,2025-11-28,CPU,New,Receipt,1,120.45,
+1411,707,2025-11-28,CPU,New,Issue,-1,120.45,170
+1412,706,2025-11-28,GPU,New,Issue,-1,55.6,170
+1413,708,2025-11-28,RAM,Recovered,Receipt,1,57.06,
+1414,709,2025-11-28,RAM,Recovered,Receipt,1,57.06,
+1415,708,2025-11-28,RAM,Recovered,Issue,-1,57.06,170
+1416,710,2025-11-28,Motherboard,New,Receipt,1,82.41,
+1417,711,2025-11-28,Motherboard,New,Receipt,1,82.41,
+1418,710,2025-11-28,Motherboard,New,Issue,-1,82.41,170
+1419,712,2025-11-28,Storage,New,Receipt,1,57.06,
+1420,713,2025-11-28,Storage,New,Receipt,1,57.06,
+1421,712,2025-11-28,Storage,New,Issue,-1,57.06,170
+1422,701,2025-11-28,Power supply,New,Issue,-1,32.92,170
+1423,714,2025-11-28,Case,New,Receipt,1,57.05,
+1424,715,2025-11-28,Case,New,Receipt,1,57.05,
+1425,714,2025-11-28,Case,New,Issue,-1,57.05,170
+1426,716,2025-12-11,Power supply,New,Receipt,1,139.2,
+1427,716,2025-12-11,Power supply,New,Issue,-1,139.2,171
+1428,713,2025-12-11,Storage,New,Issue,-1,57.06,171
+1429,717,2025-12-12,CPU,New,Receipt,1,121.1,
+1430,718,2025-12-12,CPU,New,Receipt,1,121.1,
+1431,717,2025-12-12,CPU,New,Issue,-1,121.1,172
+1432,719,2025-12-12,GPU,New,Receipt,1,203.95,
+1433,719,2025-12-12,GPU,New,Issue,-1,203.95,172
+1434,720,2025-12-12,RAM,New,Receipt,1,57.36,
+1435,721,2025-12-12,RAM,New,Receipt,1,57.36,
+1436,720,2025-12-12,RAM,New,Issue,-1,57.36,172
+1437,711,2025-12-12,Motherboard,New,Issue,-1,82.41,172
+1438,722,2025-12-12,Storage,New,Receipt,1,57.36,
+1439,722,2025-12-12,Storage,New,Issue,-1,57.36,172
+1440,723,2025-12-12,Power supply,New,Receipt,1,57.36,
+1441,724,2025-12-12,Power supply,New,Receipt,1,57.36,
+1442,723,2025-12-12,Power supply,New,Issue,-1,57.36,172
+1443,725,2025-12-12,Case,Recovered,Receipt,1,57.37,
+1444,726,2025-12-12,Case,Recovered,Receipt,1,57.37,
+1445,725,2025-12-12,Case,Recovered,Issue,-1,57.37,172
+1446,718,2025-12-19,CPU,New,Issue,-1,121.1,173
+1447,727,2025-12-19,GPU,New,Receipt,1,213.39,
+1448,727,2025-12-19,GPU,New,Issue,-1,213.39,173
+1449,721,2025-12-19,RAM,New,Issue,-1,57.36,173
+1450,728,2025-12-19,Motherboard,New,Receipt,1,86.69,
+1451,728,2025-12-19,Motherboard,New,Issue,-1,86.69,173
+1452,657,2025-12-19,Storage,Recovered,Issue,-1,69.94,173
+1453,724,2025-12-19,Power supply,New,Issue,-1,57.36,173
+1454,715,2025-12-19,Case,New,Issue,-1,57.05,173
+1455,729,2025-12-19,CPU,New,Receipt,1,157.38,
+1456,729,2025-12-19,CPU,New,Issue,-1,157.38,174
+1457,730,2025-12-19,GPU,New,Receipt,1,265.07,
+1458,730,2025-12-19,GPU,New,Issue,-1,265.07,174
+1459,731,2025-12-19,RAM,New,Receipt,1,74.55,
+1460,731,2025-12-19,RAM,New,Issue,-1,74.55,174
+1461,732,2025-12-19,Motherboard,New,Receipt,1,107.68,
+1462,732,2025-12-19,Motherboard,New,Issue,-1,107.68,174
+1463,733,2025-12-19,Storage,New,Receipt,1,74.55,
+1464,733,2025-12-19,Storage,New,Issue,-1,74.55,174
+1465,734,2025-12-19,Power supply,New,Receipt,1,74.55,
+1466,734,2025-12-19,Power supply,New,Issue,-1,74.55,174
+1467,735,2025-12-19,Case,New,Receipt,1,74.57,
+1468,735,2025-12-19,Case,New,Issue,-1,74.57,174
+1469,736,2026-01-08,CPU,New,Receipt,1,155.15,
+1470,737,2026-01-08,CPU,New,Receipt,1,155.15,
+1471,736,2026-01-08,CPU,New,Issue,-1,155.15,175
+1472,738,2026-01-08,GPU,New,Receipt,1,261.31,
+1473,738,2026-01-08,GPU,New,Issue,-1,261.31,175
+1474,739,2026-01-08,RAM,New,Receipt,1,73.5,
+1475,740,2026-01-08,RAM,New,Receipt,1,73.5,
+1476,739,2026-01-08,RAM,New,Issue,-1,73.5,175
+1477,741,2026-01-08,Motherboard,New,Receipt,1,106.16,
+1478,741,2026-01-08,Motherboard,New,Issue,-1,106.16,175
+1479,742,2026-01-08,Storage,Recovered,Receipt,1,73.5,
+1480,742,2026-01-08,Storage,Recovered,Issue,-1,73.5,175
+1481,743,2026-01-08,Power supply,New,Receipt,1,73.5,
+1482,744,2026-01-08,Power supply,New,Receipt,1,73.5,
+1483,743,2026-01-08,Power supply,New,Issue,-1,73.5,175
+1484,745,2026-01-08,Case,New,Receipt,1,73.48,
+1485,746,2026-01-08,Case,New,Receipt,1,73.48,
+1486,745,2026-01-08,Case,New,Issue,-1,73.48,175
+1487,737,2026-03-06,CPU,New,Issue,-1,155.15,176
+1488,747,2026-03-06,GPU,New,Receipt,1,174.41,
+1489,748,2026-03-06,GPU,New,Receipt,1,174.41,
+1490,747,2026-03-06,GPU,New,Issue,-1,174.41,176
+1491,740,2026-03-06,RAM,New,Issue,-1,73.5,176
+1492,749,2026-03-06,Motherboard,New,Receipt,1,70.86,
+1493,750,2026-03-06,Motherboard,New,Receipt,1,70.86,
+1494,749,2026-03-06,Motherboard,New,Issue,-1,70.86,176
+1495,751,2026-03-06,Storage,New,Receipt,1,49.05,
+1496,751,2026-03-06,Storage,New,Issue,-1,49.05,176
+1497,744,2026-03-06,Power supply,New,Issue,-1,73.5,176
+1498,746,2026-03-06,Case,New,Issue,-1,73.48,176
+1499,752,2026-03-19,Storage,New,Receipt,1,243.44,
+1500,753,2026-03-19,Storage,New,Receipt,1,243.44,
+1501,752,2026-03-19,Storage,New,Issue,-1,243.44,177
+1502,753,2026-03-21,Storage,New,Issue,-1,243.44,178
+1503,754,2026-04-07,CPU,New,Receipt,1,125.08,
+1504,754,2026-04-07,CPU,New,Issue,-1,125.08,179
+1505,748,2026-04-07,GPU,New,Issue,-1,174.41,179
+1506,755,2026-04-07,RAM,New,Receipt,1,59.24,
+1507,755,2026-04-07,RAM,New,Issue,-1,59.24,179
+1508,750,2026-04-07,Motherboard,New,Issue,-1,70.86,179
+1509,756,2026-04-07,Storage,New,Receipt,1,59.24,
+1510,757,2026-04-07,Storage,New,Receipt,1,59.24,
+1511,756,2026-04-07,Storage,New,Issue,-1,59.24,179
+1512,758,2026-04-07,Power supply,New,Receipt,1,59.24,
+1513,759,2026-04-07,Power supply,New,Receipt,1,59.24,
+1514,758,2026-04-07,Power supply,New,Issue,-1,59.24,179
+1515,760,2026-04-07,Case,New,Receipt,1,59.25,
+1516,761,2026-04-07,Case,New,Receipt,1,59.25,
+1517,760,2026-04-07,Case,New,Issue,-1,59.25,179
+1518,762,2026-05-16,CPU,New,Receipt,1,138.86,
+1519,763,2026-05-16,CPU,New,Receipt,1,138.86,
+1520,762,2026-05-16,CPU,New,Issue,-1,138.86,180
+1521,764,2026-05-16,GPU,New,Receipt,1,233.88,
+1522,765,2026-05-16,GPU,New,Receipt,1,233.88,
+1523,764,2026-05-16,GPU,New,Issue,-1,233.88,180
+1524,766,2026-05-16,RAM,New,Receipt,1,65.78,
+1525,766,2026-05-16,RAM,New,Issue,-1,65.78,180
+1526,767,2026-05-16,Motherboard,New,Receipt,1,95.01,
+1527,767,2026-05-16,Motherboard,New,Issue,-1,95.01,180
+1528,757,2026-05-16,Storage,New,Issue,-1,59.24,180
+1529,759,2026-05-16,Power supply,New,Issue,-1,59.24,180
+1530,761,2026-05-16,Case,New,Issue,-1,59.25,180
+1531,763,2026-06-19,CPU,New,Issue,-1,138.86,181
+1532,768,2026-07-17,CPU,New,Receipt,1,59.3,
+1533,768,2026-07-17,CPU,New,Issue,-1,59.3,182
+1534,769,2026-07-17,RAM,New,Receipt,1,28.09,
+1535,769,2026-07-17,RAM,New,Issue,-1,28.09,182
+1536,770,2026-07-23,CPU,New,Receipt,1,169.29,
+1537,770,2026-07-23,CPU,New,Issue,-1,169.29,183
+1538,765,2026-07-23,GPU,New,Issue,-1,233.88,183
+1539,771,2026-07-23,RAM,New,Receipt,1,80.19,
+1540,771,2026-07-23,RAM,New,Issue,-1,80.19,183
+1541,772,2026-07-23,Motherboard,New,Receipt,1,115.83,
+1542,772,2026-07-23,Motherboard,New,Issue,-1,115.83,183
+1543,773,2026-07-23,Storage,New,Receipt,1,80.19,
+1544,773,2026-07-23,Storage,New,Issue,-1,80.19,183
+1545,774,2026-07-23,Power supply,Recovered,Receipt,1,80.19,
+1546,774,2026-07-23,Power supply,Recovered,Issue,-1,80.19,183
+1547,775,2026-07-23,Case,New,Receipt,1,80.18,
+1548,775,2026-07-23,Case,New,Issue,-1,80.18,183
+1549,776,2026-07-30,CPU,New,Receipt,1,162.11,
+1550,776,2026-07-30,CPU,New,Issue,-1,162.11,184
+1551,777,2026-07-30,GPU,New,Receipt,1,273.03,
+1552,777,2026-07-30,GPU,New,Issue,-1,273.03,184
+1553,778,2026-07-30,RAM,New,Receipt,1,76.79,
+1554,779,2026-07-30,RAM,New,Receipt,1,76.79,
+1555,778,2026-07-30,RAM,New,Issue,-1,76.79,184
+1556,780,2026-07-30,Motherboard,New,Receipt,1,110.92,
+1557,781,2026-07-30,Motherboard,New,Receipt,1,110.92,
+1558,780,2026-07-30,Motherboard,New,Issue,-1,110.92,184
+1559,782,2026-07-30,Storage,New,Receipt,1,76.79,
+1560,782,2026-07-30,Storage,New,Issue,-1,76.79,184
+1561,783,2026-07-30,Power supply,New,Receipt,1,76.79,
+1562,783,2026-07-30,Power supply,New,Issue,-1,76.79,184
+1563,784,2026-07-30,Case,New,Receipt,1,76.79,
+1564,784,2026-07-30,Case,New,Issue,-1,76.79,184
+1565,785,2026-08-14,Case,New,Receipt,1,218.13,
+1566,786,2026-08-14,Case,New,Receipt,1,218.13,
+1567,785,2026-08-14,Case,New,Issue,-1,218.13,185
+1568,787,2026-08-31,CPU,New,Receipt,1,153.44,
+1569,787,2026-08-31,CPU,New,Issue,-1,153.44,186
+1570,788,2026-08-31,GPU,New,Receipt,1,258.43,
+1571,788,2026-08-31,GPU,New,Issue,-1,258.43,186
+1572,779,2026-08-31,RAM,New,Issue,-1,76.79,186
+1573,781,2026-08-31,Motherboard,New,Issue,-1,110.92,186
+1574,789,2026-08-31,Storage,New,Receipt,1,72.68,
+1575,789,2026-08-31,Storage,New,Issue,-1,72.68,186
+1576,790,2026-08-31,Power supply,New,Receipt,1,72.68,
+1577,790,2026-08-31,Power supply,New,Issue,-1,72.68,186
+1578,786,2026-08-31,Case,New,Issue,-1,218.13,186
+1579,791,2026-10-01,Motherboard,New,Receipt,1,81.45,
+1580,792,2026-10-01,Motherboard,New,Receipt,1,81.45,
+1581,791,2026-10-01,Motherboard,New,Issue,-1,81.45,187
+1582,793,2026-10-20,CPU,New,Receipt,1,164.49,
+1583,793,2026-10-20,CPU,New,Issue,-1,164.49,188
+1584,794,2026-11-17,CPU,New,Receipt,1,143.16,
+1585,794,2026-11-17,CPU,New,Issue,-1,143.16,189
+1586,795,2026-11-17,GPU,New,Receipt,1,241.11,
+1587,796,2026-11-17,GPU,New,Receipt,1,241.11,
+1588,795,2026-11-17,GPU,New,Issue,-1,241.11,189
+1589,797,2026-11-17,RAM,New,Receipt,1,67.81,
+1590,798,2026-11-17,RAM,New,Receipt,1,67.81,
+1591,797,2026-11-17,RAM,New,Issue,-1,67.81,189
+1592,792,2026-11-17,Motherboard,New,Issue,-1,81.45,189
+1593,799,2026-11-17,Storage,New,Receipt,1,67.81,
+1594,799,2026-11-17,Storage,New,Issue,-1,67.81,189
+1595,800,2026-11-17,Power supply,New,Receipt,1,67.81,
+1596,800,2026-11-17,Power supply,New,Issue,-1,67.81,189
+1597,726,2026-11-17,Case,Recovered,Issue,-1,57.37,189

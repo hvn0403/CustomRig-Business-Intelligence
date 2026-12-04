@@ -1,0 +1,34 @@
+{
+  "name": "CustomRig | Slate and Teal",
+  "dataColors": [
+    "#087F8C",
+    "#385C9C",
+    "#E5A34B",
+    "#6C7890",
+    "#5CB7B0",
+    "#A78BFA"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#172B45",
+  "tableAccent": "#087F8C",
+  "good": "#087F8C",
+  "bad": "#B45353",
+  "neutral": "#64748B",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#172B45"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#475569"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 30,
+      "color": "#172B45"
+    }
+  }
+}
